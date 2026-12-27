@@ -1,0 +1,158 @@
+{
+  "generated_at": "2026-12-24T04:51:38.822Z",
+  "base": "http://localhost:3100",
+  "static_js_files": 115,
+  "static_js_total": {
+    "raw": 3246852,
+    "gzip": 1023301
+  },
+  "largest_chunks_gzip": [
+    {
+      "file": "chunks/424o_krzuuif6.js",
+      "raw": 923039,
+      "gzip": 242415
+    },
+    {
+      "file": "chunks/0v47b4hc3dtzh.js",
+      "raw": 229533,
+      "gzip": 72081
+    },
+    {
+      "file": "chunks/0cz1d0mv5g_q7.js",
+      "raw": 112594,
+      "gzip": 39520
+    },
+    {
+      "file": "chunks/3cw3tbu_usf65.js",
+      "raw": 134071,
+      "gzip": 36712
+    },
+    {
+      "file": "chunks/1bkayqb6ty8bt.js",
+      "raw": 70998,
+      "gzip": 27461
+    },
+    {
+      "file": "chunks/3quixfjfmjw6-.js",
+      "raw": 53654,
+      "gzip": 21580
+    },
+    {
+      "file": "chunks/28ywa6xefua67.js",
+      "raw": 43477,
+      "gzip": 17568
+    },
+    {
+      "file": "chunks/0imx316cqyl3i.js",
+      "raw": 45636,
+      "gzip": 16877
+    },
+    {
+      "file": "chunks/01nj6lz8ne5xb.js",
+      "raw": 41043,
+      "gzip": 14393
+    },
+    {
+      "file": "chunks/3dbnhjfjvjwwb.js",
+      "raw": 40696,
+      "gzip": 14320
+    },
+    {
+      "file": "chunks/3eduw741tcvfn.js",
+      "raw": 39954,
+      "gzip": 13019
+    },
+    {
+      "file": "chunks/3bq2pv6ida87j.js",
+      "raw": 37658,
+      "gzip": 12033
+    }
+  ],
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "html_bytes": 415692,
+      "scripts": 19,
+      "js_raw": 858940,
+      "js_gzip": 277441,
+      "three_js": false
+    },
+    {
+      "route": "/pricing",
+      "status": 200,
+      "html_bytes": 311634,
+      "scripts": 18,
+      "js_raw": 838113,
+      "js_gzip": 271322,
+      "three_js": false
+    },
+    {
+      "route": "/domains",
+      "status": 200,
+      "html_bytes": 115025,
+      "scripts": 18,
+      "js_raw": 833657,
+      "js_gzip": 270218,
+      "three_js": false
+    },
+    {
+      "route": "/domains/tld/com",
+      "status": 200,
+      "html_bytes": 83575,
+      "scripts": 18,
+      "js_raw": 831305,
+      "js_gzip": 269602,
+      "three_js": false
+    },
+    {
+      "route": "/blog",
+      "status": 200,
+      "html_bytes": 81551,
+      "scripts": 17,
+      "js_raw": 823624,
+      "js_gzip": 266393,
+      "three_js": false
+    },
+    {
+      "route": "/blog/vps-vs-vds-which-to-choose",
+      "status": 200,
+      "html_bytes": 77851,
+      "scripts": 17,
+      "js_raw": 823624,
+      "js_gzip": 266393,
+      "three_js": false
+    },
+    {
+      "route": "/faq",
+      "status": 200,
+      "html_bytes": 141922,
+      "scripts": 17,
+      "js_raw": 823624,
+      "js_gzip": 266393,
+      "three_js": false
+    },
+    {
+      "route": "/login",
+      "status": 200,
+      "html_bytes": 19642,
+      "scripts": 14,
+      "js_raw": 748060,
+      "js_gzip": 240813,
+      "three_js": false
+    },
+    {
+      "route": "/checkout",
+      "status": 307
+    },
+    {
+      "route": "/legal/privacy-policy",
+      "status": 200,
+      "html_bytes": 72269,
+      "scripts": 17,
+      "js_raw": 823624,
+      "js_gzip": 266393,
+      "three_js": false
+    }
+  ]
+}

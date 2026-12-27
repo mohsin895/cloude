@@ -1,0 +1,89 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "nelsis/cloud-api",
+    "type": "project",
+    "description": "NELSIS CLOUD backend: Laravel 12 modular monolith (API, billing, provisioning).",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3",
+        "ext-intl": "*",
+        "ext-pdo_pgsql": "*",
+        "ext-redis": "*",
+        "laravel/framework": "^12.52",
+        "laravel/sanctum": "^4.5",
+        "laravel/horizon": "^5.52",
+        "laravel/tinker": "^2.11",
+        "brick/money": "^0.11.2",
+        "brick/math": "^0.14.8",
+        "pragmarx/google2fa": "^9.1",
+        "league/flysystem-aws-s3-v3": "^3.35",
+        "dedoc/scramble": "^0.13",
+        "laravel/socialite": "^5.24"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.24",
+        "larastan/larastan": "^3.16",
+        "laravel/pint": "^1.33",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^8.9",
+        "pestphp/pest": "^4.7",
+        "pestphp/pest-plugin-laravel": "^4.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "setup": [
+            "composer install",
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\"",
+            "@php artisan key:generate",
+            "@php artisan migrate --force",
+            "@php artisan db:seed --force"
+        ],
+        "test": [
+            "@php artisan config:clear --ansi",
+            "@php vendor/bin/pest"
+        ],
+        "analyse": "@php vendor/bin/phpstan analyse --memory-limit=1G",
+        "lint": "@php vendor/bin/pint --test",
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        },
+        "platform": {
+            "php": "8.3.6"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "suggest": {
+        "ext-bcmath": "Faster arbitrary-precision money arithmetic (brick/math)",
+        "ext-gmp": "Fastest arbitrary-precision arithmetic (brick/math)"
+    }
+}

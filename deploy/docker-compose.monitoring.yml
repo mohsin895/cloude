@@ -1,0 +1,62 @@
+# Monitoring and centralized logging. Start next to the main stack:
+#   docker compose -f deploy/docker-compose.prod.yml -f deploy/docker-compose.monitoring.yml --env-file deploy/env/stack.env up -d
+# Grafana and Prometheus are NOT published; reach them through an SSH tunnel or an authenticated reverse proxy.
+services:
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    volumes: [./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro, ./monitoring/alert-rules.yml:/etc/prometheus/alert-rules.yml:ro, promdata:/prometheus]
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.retention.time=30d"]
+    networks: [backend, egress]
+    restart: unless-stopped
+  alertmanager:
+    image: prom/alertmanager:v0.27.0
+    volumes: [./monitoring/alertmanager.yml:/etc/alertmanager/alertmanager.yml:ro]
+    networks: [backend, egress]
+    restart: unless-stopped
+  blackbox:
+    image: prom/blackbox-exporter:v0.25.0
+    volumes: [./monitoring/blackbox.yml:/etc/blackbox_exporter/config.yml:ro]
+    networks: [egress, backend]
+    restart: unless-stopped
+  node-exporter:
+    image: prom/node-exporter:v1.8.2
+    pid: host
+    volumes: ["/:/host:ro,rslave"]
+    command: ["--path.rootfs=/host"]
+    networks: [backend]
+    restart: unless-stopped
+  cadvisor:
+    image: gcr.io/cadvisor/cadvisor:v0.49.1
+    volumes: ["/:/rootfs:ro", "/var/run:/var/run:ro", "/sys:/sys:ro", "/var/lib/docker/:/var/lib/docker:ro"]
+    networks: [backend]
+    restart: unless-stopped
+  postgres-exporter:
+    image: prometheuscommunity/postgres-exporter:v0.15.0
+    env_file: [env/postgres-exporter.env]   # DATA_SOURCE_NAME=postgresql://monitor:...@postgres:5432/nelsis?sslmode=disable (read-only role)
+    networks: [backend]
+    restart: unless-stopped
+  redis-exporter:
+    image: oliver006/redis_exporter:v1.62.0
+    env_file: [env/redis-exporter.env]      # REDIS_ADDR=redis://redis:6379 and REDIS_PASSWORD=...
+    networks: [backend]
+    restart: unless-stopped
+  loki:
+    image: grafana/loki:3.2.0
+    volumes: [./monitoring/loki.yml:/etc/loki/local-config.yaml:ro, lokidata:/loki]
+    command: ["-config.file=/etc/loki/local-config.yaml"]
+    networks: [backend]
+    restart: unless-stopped
+  promtail:
+    image: grafana/promtail:3.2.0
+    volumes: [./monitoring/promtail.yml:/etc/promtail/config.yml:ro, "/var/run/docker.sock:/var/run/docker.sock:ro"]
+    command: ["-config.file=/etc/promtail/config.yml"]
+    networks: [backend]
+    restart: unless-stopped
+  grafana:
+    image: grafana/grafana:11.3.0
+    env_file: [env/grafana.env]             # GF_SECURITY_ADMIN_PASSWORD=...
+    volumes: [./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro, ./monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro, grafanadata:/var/lib/grafana]
+    networks: [backend]
+    restart: unless-stopped
+networks: { backend: { external: false }, egress: { external: false } }
+volumes: { promdata: {}, lokidata: {}, grafanadata: {} }

@@ -1,0 +1,134 @@
+{
+  "generated_at": "2026-12-24T04:57:56.586Z",
+  "form_factor": "mobile",
+  "throttling": "simulated (Lighthouse default: 4x CPU slowdown, slow 4G for mobile)",
+  "host": "shared sandbox, 2 vCPU, API on same host",
+  "base": "http://localhost:3100",
+  "results": [
+    {
+      "page": "/",
+      "runs": 3,
+      "perf": 75,
+      "a11y": 97,
+      "best_practices": 100,
+      "seo": 100,
+      "lcp_ms": 3764,
+      "cls": 0,
+      "tbt_ms": 647,
+      "fcp_ms": 1129,
+      "speed_index_ms": 2490,
+      "transfer_kb": 658,
+      "failed_audits_last_run": [
+        "mainthread-work-breakdown",
+        "bootup-time",
+        "color-contrast",
+        "label-content-name-mismatch",
+        "network-dependency-tree-insight",
+        "render-blocking-insight"
+      ]
+    },
+    {
+      "page": "/pricing",
+      "runs": 3,
+      "perf": 89,
+      "a11y": 96,
+      "best_practices": 100,
+      "seo": 100,
+      "lcp_ms": 954,
+      "cls": 0,
+      "tbt_ms": 451,
+      "fcp_ms": 954,
+      "speed_index_ms": 1096,
+      "transfer_kb": 548,
+      "failed_audits_last_run": [
+        "mainthread-work-breakdown",
+        "color-contrast",
+        "label-content-name-mismatch",
+        "network-dependency-tree-insight",
+        "render-blocking-insight"
+      ]
+    },
+    {
+      "page": "/domains",
+      "runs": 3,
+      "perf": 94,
+      "a11y": 96,
+      "best_practices": 100,
+      "seo": 100,
+      "lcp_ms": 917,
+      "cls": 0.005,
+      "tbt_ms": 284,
+      "fcp_ms": 917,
+      "speed_index_ms": 917,
+      "transfer_kb": 561,
+      "failed_audits_last_run": [
+        "mainthread-work-breakdown",
+        "color-contrast",
+        "label-content-name-mismatch",
+        "network-dependency-tree-insight"
+      ]
+    },
+    {
+      "page": "/domains/tld/com",
+      "runs": 3,
+      "perf": 96,
+      "a11y": 96,
+      "best_practices": 100,
+      "seo": 100,
+      "lcp_ms": 958,
+      "cls": 0.001,
+      "tbt_ms": 229,
+      "fcp_ms": 958,
+      "speed_index_ms": 958,
+      "transfer_kb": 424,
+      "failed_audits_last_run": [
+        "color-contrast",
+        "label-content-name-mismatch",
+        "network-dependency-tree-insight",
+        "render-blocking-insight"
+      ]
+    },
+    {
+      "page": "/blog/vps-vs-vds-which-to-choose",
+      "runs": 3,
+      "perf": 97,
+      "a11y": 96,
+      "best_practices": 100,
+      "seo": 100,
+      "lcp_ms": 924,
+      "cls": 0.003,
+      "tbt_ms": 187,
+      "fcp_ms": 924,
+      "speed_index_ms": 970,
+      "transfer_kb": 388,
+      "failed_audits_last_run": [
+        "mainthread-work-breakdown",
+        "color-contrast",
+        "label-content-name-mismatch",
+        "network-dependency-tree-insight",
+        "render-blocking-insight"
+      ]
+    },
+    {
+      "page": "/faq",
+      "runs": 3,
+      "perf": 93,
+      "a11y": 96,
+      "best_practices": 100,
+      "seo": 100,
+      "lcp_ms": 921,
+      "cls": 0.001,
+      "tbt_ms": 304,
+      "fcp_ms": 921,
+      "speed_index_ms": 1259,
+      "transfer_kb": 392,
+      "failed_audits_last_run": [
+        "mainthread-work-breakdown",
+        "color-contrast",
+        "label-content-name-mismatch",
+        "network-dependency-tree-insight",
+        "render-blocking-insight"
+      ]
+    }
+  ]
+}

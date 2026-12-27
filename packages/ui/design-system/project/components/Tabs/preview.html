@@ -1,0 +1,15 @@
+<!-- @dsCard group="Navigation" height=150 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Tabs — preview</title></head>
+<body>
+<div id="root" class="nc-preview-col"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { width: '100%' } }, h(U.Tabs, { label: 'Server views', items: [
+  { id: 'o', label: 'Overview', content: h('p', { className: 'type-body-md text-ink-muted' }, 'CPU, memory and network at a glance.') },
+  { id: 'n', label: 'Network', content: h('p', { className: 'type-body-md text-ink-muted' }, 'IP addresses, reverse DNS and firewall rules.') },
+  { id: 'b', label: 'Backups', badge: h(U.Badge, { tone: 'info' }, '3'), content: h('p', { className: 'type-body-md text-ink-muted' }, 'Daily snapshots, kept for 7 days.') }] })));
+</script>
+</body>
+</html>

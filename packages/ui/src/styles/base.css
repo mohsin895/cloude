@@ -1,0 +1,185 @@
+/* NELSIS base layer: page defaults, focus, glass, keyframes. Framework-agnostic CSS. */
+
+@layer base {
+  html {
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans-stack);
+    font-size: 15px;
+    line-height: 24px;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body { min-height: 100dvh; }
+  ::selection { background: var(--primary-soft); color: var(--primary-soft-ink); }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  dialog::backdrop { background: transparent; }
+}
+
+@layer components {
+  /* Glass: blur + translucent fill + hairline. Falls back to solid surface when blur is unsupported
+     or the user asks for reduced transparency. */
+  .nc-glass {
+    background: var(--surface-glass);
+    border: 1px solid var(--line-glass);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+  }
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .nc-glass { background: var(--surface-raised); }
+  }
+  @media (prefers-reduced-transparency: reduce) {
+    .nc-glass { background: var(--surface-raised); backdrop-filter: none; -webkit-backdrop-filter: none; }
+  }
+
+  /* Subtle grid backdrop for hero and dashboard headers. Static: no motion. */
+  .nc-gridlines {
+    background-image:
+      linear-gradient(var(--line-glass) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line-glass) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse at 50% 0%, #000 30%, transparent 75%);
+  }
+
+  .nc-skeleton {
+    position: relative;
+    overflow: hidden;
+    background: color-mix(in oklab, var(--ink) 9%, transparent);
+  }
+  .nc-skeleton::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, var(--line-glass), transparent);
+    animation: nc-shimmer 1.4s var(--ease-standard) infinite;
+  }
+
+  .nc-dialog[open] { animation: nc-pop-in var(--duration-base) var(--ease-enter); }
+  .nc-dialog[open]::backdrop { background: rgba(7, 10, 26, 0.55); backdrop-filter: blur(4px); animation: nc-fade-in var(--duration-base) var(--ease-enter); }
+  .nc-drawer[open] { animation: nc-slide-in-right var(--duration-slow) var(--ease-enter); }
+  .nc-drawer[data-side="left"][open] { animation-name: nc-slide-in-left; }
+  .nc-drawer[open]::backdrop { background: rgba(7, 10, 26, 0.55); animation: nc-fade-in var(--duration-base) var(--ease-enter); }
+  .nc-toast-enter { animation: nc-toast-in var(--duration-slow) var(--ease-emphasized); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .nc-skeleton::after { animation: none; display: none; }
+    .nc-dialog[open], .nc-dialog[open]::backdrop, .nc-drawer[open], .nc-drawer[open]::backdrop, .nc-toast-enter { animation: none; }
+  }
+}
+
+@keyframes nc-shimmer { to { transform: translateX(100%); } }
+@keyframes nc-fade-in { from { opacity: 0; } }
+@keyframes nc-pop-in { from { opacity: 0; transform: translateY(8px) scale(0.98); } }
+@keyframes nc-slide-in-right { from { transform: translateX(100%); } }
+@keyframes nc-slide-in-left { from { transform: translateX(-100%); } }
+@keyframes nc-toast-in { from { opacity: 0; transform: translateY(12px) scale(0.96); } }
+@keyframes nc-spin { to { transform: rotate(360deg); } }
+@keyframes nc-pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) {
+  .nc-spin { animation-duration: 1.6s !important; }
+  .nc-live-dot { animation: none !important; }
+}
+
+/* ---- Cinematic layer: aurora, 3D tilt cards, marquee, scroll progress. All decorative, all motion-safe. ---- */
+@layer components {
+  .nc-aurora { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+  .nc-aurora::before, .nc-aurora::after, .nc-aurora > i {
+    content: ""; position: absolute; border-radius: 9999px; filter: blur(80px); opacity: 0.38; will-change: transform;
+  }
+  .nc-aurora::before { width: 60vw; height: 60vw; max-width: 760px; max-height: 760px; left: -12%; top: -30%; background: radial-gradient(closest-side, var(--accent), transparent); animation: nc-drift-a 22s ease-in-out infinite alternate; }
+  .nc-aurora::after { width: 46vw; height: 46vw; max-width: 620px; max-height: 620px; right: -10%; top: 10%; background: radial-gradient(closest-side, var(--chart-2), transparent); opacity: 0.22; animation: nc-drift-b 28s ease-in-out infinite alternate; }
+  .nc-aurora > i { width: 36vw; height: 36vw; max-width: 460px; max-height: 460px; left: 38%; bottom: -30%; background: radial-gradient(closest-side, var(--primary), transparent); opacity: 0.25; animation: nc-drift-a 31s ease-in-out infinite alternate-reverse; }
+
+  :root:not([data-theme="dark"]) .nc-hero3d { opacity: 0.34; }
+  .nc-scene-in { animation: nc-fade-in 1.6s 0.2s var(--ease-enter, ease-out) backwards; mask-image: linear-gradient(#000 70%, transparent); -webkit-mask-image: linear-gradient(#000 70%, transparent); }
+
+  .nc-tilt { position: relative; transform-style: preserve-3d; transform: perspective(900px) rotateX(var(--tx, 0deg)) rotateY(var(--ty, 0deg)); transition: transform 0.25s var(--ease-enter, ease-out); will-change: transform; }
+  .nc-tilt::after {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity 0.25s;
+    background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%);
+  }
+  .nc-tilt:hover::after, .nc-tilt:focus-within::after { opacity: 1; }
+  .nc-tilt-lift { transform: translateZ(24px); }
+
+  .nc-gradient-text { background: linear-gradient(100deg, var(--primary), var(--chart-2) 60%, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; background-size: 200% auto; animation: nc-shine 8s linear infinite; }
+
+  .nc-marquee { display: flex; overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+  .nc-marquee > ul { display: flex; flex-shrink: 0; gap: 0.75rem; padding-right: 0.75rem; animation: nc-marquee 38s linear infinite; }
+  .nc-marquee:hover > ul { animation-play-state: paused; }
+
+  .nc-scroll-progress { position: fixed; z-index: 60; inset: 0 0 auto 0; height: 3px; transform-origin: 0 50%; background: linear-gradient(90deg, var(--primary), var(--chart-2)); }
+
+  .nc-beam { position: relative; overflow: hidden; }
+  .nc-beam::before { content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1px; background: conic-gradient(from var(--beam, 0deg), transparent 0 70%, var(--accent), transparent); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: nc-beam 6s linear infinite; pointer-events: none; }
+}
+@property --beam { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes nc-beam { to { --beam: 360deg; } }
+@keyframes nc-drift-a { to { transform: translate3d(8%, 10%, 0) scale(1.15); } }
+@keyframes nc-drift-b { to { transform: translate3d(-10%, 8%, 0) scale(0.9); } }
+@keyframes nc-shine { to { background-position: 200% center; } }
+@keyframes nc-marquee { to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .nc-aurora::before, .nc-aurora::after, .nc-aurora > i, .nc-gradient-text, .nc-beam::before { animation: none !important; }
+  .nc-marquee > ul { animation: none !important; }
+  .nc-marquee { overflow-x: auto; mask-image: none; -webkit-mask-image: none; }
+  .nc-scene-in { animation: none; }
+  .nc-tilt { transform: none !important; transition: none; }
+}
+
+/* ---- Modern interaction layer: buttons, lift cards, scroll-driven rise, floating art ---- */
+@layer components {
+  .nc-btn-primary { background-image: linear-gradient(180deg, color-mix(in srgb, white 14%, transparent), transparent 60%); box-shadow: 0 1px 2px rgba(20,10,50,.18), 0 6px 18px -8px color-mix(in srgb, var(--primary) 70%, transparent); }
+  .nc-btn-primary:hover { box-shadow: 0 1px 2px rgba(20,10,50,.18), 0 10px 26px -8px color-mix(in srgb, var(--primary) 85%, transparent); }
+  .nc-btn-primary::after { content: ""; position: absolute; inset: 0; pointer-events: none; transform: translateX(-120%) skewX(-20deg); background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent); transition: transform .7s var(--ease-enter, ease-out); }
+  .nc-btn-primary:hover::after { transform: translateX(120%) skewX(-20deg); }
+
+  .nc-lift { transition: transform .28s var(--ease-enter, ease-out), box-shadow .28s, border-color .28s; }
+  .nc-lift:hover, .nc-lift:focus-within { transform: translateY(-4px); box-shadow: 0 18px 40px -22px color-mix(in srgb, var(--primary) 55%, transparent); }
+  .nc-lift:hover { border-color: color-mix(in srgb, var(--primary) 45%, var(--line, transparent)); }
+
+  .nc-float { animation: nc-float 7s ease-in-out infinite; }
+
+  details > summary { transition: color .2s; }
+  details[open] > summary { color: var(--primary); }
+  details[open] > *:not(summary) { animation: nc-fade-in .35s var(--ease-enter, ease-out); }
+}
+@keyframes nc-float { 50% { transform: translateY(-10px); } }
+@keyframes nc-rise { from { opacity: 0; transform: translateY(22px) scale(.985); } }
+/* Cards rise as they scroll into view where the browser supports scroll-driven animation; else once on load. */
+.nc-rise > * { animation: nc-rise .6s var(--ease-enter, ease-out) backwards; }
+.nc-rise > *:nth-child(2) { animation-delay: .06s } .nc-rise > *:nth-child(3) { animation-delay: .12s } .nc-rise > *:nth-child(4) { animation-delay: .18s }
+.nc-rise > *:nth-child(5) { animation-delay: .24s } .nc-rise > *:nth-child(n+6) { animation-delay: .3s }
+@supports (animation-timeline: view()) {
+  .nc-rise > * { animation: nc-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 45%; animation-delay: 0s !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nc-btn-primary::after { display: none; }
+  .nc-lift, .nc-lift:hover, .nc-lift:focus-within { transform: none; transition: none; }
+  .nc-float, .nc-rise > *, details[open] > *:not(summary) { animation: none !important; }
+  button, a { scroll-behavior: auto; }
+}
+
+/* ---- Text, grid and section effects ---- */
+@layer components {
+  .nc-section { isolation: isolate; }
+  .nc-section::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 1px; z-index: 1; pointer-events: none; background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--primary) 45%, transparent), transparent); }
+  .nc-dots { z-index: -1; background-image: radial-gradient(color-mix(in srgb, var(--primary) 22%, transparent) 1px, transparent 1.2px); background-size: 28px 28px; mask-image: radial-gradient(ellipse 70% 60% at 85% 0%, #000, transparent 70%); -webkit-mask-image: radial-gradient(ellipse 70% 60% at 85% 0%, #000, transparent 70%); opacity: .7; }
+  .nc-section > .nc-aurora { z-index: -1; opacity: .8; }
+
+  .nc-eyebrow { position: relative; display: inline-flex; align-items: center; gap: .6rem; }
+  .nc-eyebrow::before { content: ""; height: 2px; width: 1.6rem; border-radius: 2px; background: linear-gradient(90deg, var(--primary), var(--chart-2)); transform-origin: left; animation: nc-line-in .8s var(--ease-enter, ease-out) both; }
+  .nc-badge-glow { box-shadow: 0 0 0 0 color-mix(in srgb, var(--primary) 40%, transparent); animation: nc-glow-pulse 3.2s ease-in-out infinite; }
+
+  .nc-link-fx { background-image: linear-gradient(currentColor, currentColor); background-size: 0 1px; background-position: 0 100%; background-repeat: no-repeat; transition: background-size .3s; }
+  .nc-link-fx:hover { background-size: 100% 1px; }
+  main p a:not([class]), main li a:not([class]) { text-decoration: none; background-image: linear-gradient(currentColor, currentColor); background-size: 100% 1px; background-position: 0 100%; background-repeat: no-repeat; transition: background-size .3s, color .2s; }
+  main p a:not([class]):hover, main li a:not([class]):hover { background-size: 0 1px; color: var(--primary); }
+}
+@keyframes nc-line-in { from { transform: scaleX(0); opacity: 0; } }
+@keyframes nc-glow-pulse { 50% { box-shadow: 0 0 0 8px transparent, 0 0 22px -4px color-mix(in srgb, var(--primary) 55%, transparent); } }
+@media (prefers-reduced-motion: reduce) { .nc-eyebrow::before, .nc-badge-glow { animation: none !important; } }

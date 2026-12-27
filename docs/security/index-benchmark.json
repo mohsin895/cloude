@@ -1,0 +1,19 @@
+{
+  "rows": {
+    "ai_conversations": 20000,
+    "ai_messages": 500000
+  },
+  "runs_per_query": 15,
+  "statistic": "median of EXPLAIN ANALYZE execution time (ms)",
+  "read_messages_of_one_conversation_ms": {
+    "before": 36.38,
+    "after": 0.235,
+    "speedup_x": 154.8
+  },
+  "cascade_delete_one_conversation_ms": {
+    "before": 50.562,
+    "after": 1.689,
+    "speedup_x": 29.9
+  },
+  "indexes_added": 176
+}

@@ -1,0 +1,12 @@
+<!-- @dsCard group="Display" height=72 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Avatar — preview</title></head>
+<body>
+<div id="root" class="nc-preview"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(U.Avatar, { name: 'Nur Uddin', size: 'sm' }), h(U.Avatar, { name: 'Nelsis Limited' }), h(U.Avatar, { name: 'Support Team', size: 'lg' })));
+</script>
+</body>
+</html>

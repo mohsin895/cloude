@@ -1,0 +1,410 @@
+{
+  "generated_at": "2026-12-24T05:00:13.161Z",
+  "base": "http://localhost:3100",
+  "sitemap_urls": 49,
+  "pages_ok": 46,
+  "pages_with_problems": 3,
+  "orphans": [],
+  "broken_internal_links": [],
+  "robots_txt_has_sitemap": true,
+  "pages": [
+    {
+      "url": "/",
+      "status": 200,
+      "problems": [],
+      "title_len": 64,
+      "description_len": 154,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/pricing",
+      "status": 200,
+      "problems": [],
+      "title_len": 59,
+      "description_len": 136,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/domains",
+      "status": 200,
+      "problems": [],
+      "title_len": 63,
+      "description_len": 155,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/domains/transfer",
+      "status": 200,
+      "problems": [],
+      "title_len": 65,
+      "description_len": 148,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/compare",
+      "status": 200,
+      "problems": [
+        "title length 76"
+      ],
+      "title_len": 76,
+      "description_len": 138,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/enterprise",
+      "status": 200,
+      "problems": [],
+      "title_len": 66,
+      "description_len": 159,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/data-centers",
+      "status": 200,
+      "problems": [],
+      "title_len": 36,
+      "description_len": 125,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/about",
+      "status": 200,
+      "problems": [],
+      "title_len": 33,
+      "description_len": 158,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/contact",
+      "status": 200,
+      "problems": [],
+      "title_len": 35,
+      "description_len": 108,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/blog",
+      "status": 200,
+      "problems": [],
+      "title_len": 63,
+      "description_len": 126,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/knowledge-base",
+      "status": 200,
+      "problems": [],
+      "title_len": 50,
+      "description_len": 104,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/faq",
+      "status": 200,
+      "problems": [],
+      "title_len": 41,
+      "description_len": 83,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/cloud-hosting",
+      "status": 200,
+      "problems": [],
+      "title_len": 53,
+      "description_len": 136,
+      "jsonld_blocks": 4
+    },
+    {
+      "url": "/shared-hosting",
+      "status": 200,
+      "problems": [],
+      "title_len": 40,
+      "description_len": 135,
+      "jsonld_blocks": 4
+    },
+    {
+      "url": "/wordpress-hosting",
+      "status": 200,
+      "problems": [],
+      "title_len": 40,
+      "description_len": 143,
+      "jsonld_blocks": 4
+    },
+    {
+      "url": "/reseller-hosting",
+      "status": 200,
+      "problems": [],
+      "title_len": 43,
+      "description_len": 134,
+      "jsonld_blocks": 4
+    },
+    {
+      "url": "/business-hosting",
+      "status": 200,
+      "problems": [],
+      "title_len": 57,
+      "description_len": 142,
+      "jsonld_blocks": 4
+    },
+    {
+      "url": "/vps-hosting",
+      "status": 200,
+      "problems": [],
+      "title_len": 48,
+      "description_len": 142,
+      "jsonld_blocks": 4
+    },
+    {
+      "url": "/vds-hosting",
+      "status": 200,
+      "problems": [],
+      "title_len": 51,
+      "description_len": 149,
+      "jsonld_blocks": 4
+    },
+    {
+      "url": "/dedicated-servers",
+      "status": 200,
+      "problems": [],
+      "title_len": 32,
+      "description_len": 144,
+      "jsonld_blocks": 4
+    },
+    {
+      "url": "/gpu-servers",
+      "status": 200,
+      "problems": [],
+      "title_len": 47,
+      "description_len": 148,
+      "jsonld_blocks": 4
+    },
+    {
+      "url": "/custom-servers",
+      "status": 200,
+      "problems": [],
+      "title_len": 43,
+      "description_len": 137,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/business-email",
+      "status": 200,
+      "problems": [],
+      "title_len": 52,
+      "description_len": 135,
+      "jsonld_blocks": 4
+    },
+    {
+      "url": "/ssl-certificates",
+      "status": 200,
+      "problems": [],
+      "title_len": 56,
+      "description_len": 142,
+      "jsonld_blocks": 4
+    },
+    {
+      "url": "/cdn",
+      "status": 200,
+      "problems": [],
+      "title_len": 47,
+      "description_len": 153,
+      "jsonld_blocks": 4
+    },
+    {
+      "url": "/backup",
+      "status": 200,
+      "problems": [],
+      "title_len": 49,
+      "description_len": 126,
+      "jsonld_blocks": 4
+    },
+    {
+      "url": "/managed-cloud",
+      "status": 200,
+      "problems": [],
+      "title_len": 43,
+      "description_len": 158,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/domains/tld/com",
+      "status": 200,
+      "problems": [],
+      "title_len": 56,
+      "description_len": 157,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/domains/tld/net",
+      "status": 200,
+      "problems": [],
+      "title_len": 56,
+      "description_len": 157,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/domains/tld/org",
+      "status": 200,
+      "problems": [],
+      "title_len": 56,
+      "description_len": 157,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/domains/tld/xyz",
+      "status": 200,
+      "problems": [],
+      "title_len": 55,
+      "description_len": 156,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/domains/tld/io",
+      "status": 200,
+      "problems": [],
+      "title_len": 55,
+      "description_len": 156,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/domains/tld/co",
+      "status": 200,
+      "problems": [],
+      "title_len": 55,
+      "description_len": 156,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/domains/tld/info",
+      "status": 200,
+      "problems": [],
+      "title_len": 56,
+      "description_len": 157,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/domains/tld/online",
+      "status": 200,
+      "problems": [],
+      "title_len": 58,
+      "description_len": 159,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/domains/tld/store",
+      "status": 200,
+      "problems": [],
+      "title_len": 57,
+      "description_len": 158,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/domains/tld/tech",
+      "status": 200,
+      "problems": [],
+      "title_len": 56,
+      "description_len": 157,
+      "jsonld_blocks": 3
+    },
+    {
+      "url": "/blog/vps-vs-vds-which-to-choose",
+      "status": 200,
+      "problems": [],
+      "title_len": 55,
+      "description_len": 111,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/blog/email-deliverability-spf-dkim-dmarc",
+      "status": 200,
+      "problems": [
+        "title length 91"
+      ],
+      "title_len": 91,
+      "description_len": 95,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/blog/choosing-a-server-location",
+      "status": 200,
+      "problems": [],
+      "title_len": 61,
+      "description_len": 116,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/knowledge-base/verify-your-account",
+      "status": 200,
+      "problems": [],
+      "title_len": 56,
+      "description_len": 65,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/knowledge-base/pay-an-invoice",
+      "status": 200,
+      "problems": [],
+      "title_len": 29,
+      "description_len": 63,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/knowledge-base/change-nameservers",
+      "status": 200,
+      "problems": [],
+      "title_len": 54,
+      "description_len": 80,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/knowledge-base/transfer-a-domain-in",
+      "status": 200,
+      "problems": [],
+      "title_len": 42,
+      "description_len": 58,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/knowledge-base/set-up-email-on-phone",
+      "status": 200,
+      "problems": [],
+      "title_len": 52,
+      "description_len": 56,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/knowledge-base/add-spf-dkim-dmarc",
+      "status": 200,
+      "problems": [],
+      "title_len": 46,
+      "description_len": 51,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/knowledge-base/website-not-loading",
+      "status": 200,
+      "problems": [],
+      "title_len": 40,
+      "description_len": 54,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/knowledge-base/cannot-send-email",
+      "status": 200,
+      "problems": [
+        "description length 45"
+      ],
+      "title_len": 45,
+      "description_len": 45,
+      "jsonld_blocks": 2
+    },
+    {
+      "url": "/knowledge-base/ssh-connection-refused",
+      "status": 200,
+      "problems": [],
+      "title_len": 55,
+      "description_len": 54,
+      "jsonld_blocks": 2
+    }
+  ]
+}

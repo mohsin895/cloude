@@ -1,0 +1,4 @@
+{"url":"http://127.0.0.1:8101/up","concurrency":32,"seconds":15,"requests":2106,"req_per_s":140.4,"status":{"200":2106},"errors":0,"p50_ms":225.9,"p90_ms":273.4,"p99_ms":302.8,"max_ms":316.4,"kb_per_s":252,"success_pct":100}
+{"url":"http://127.0.0.1:8101/api/v1/health","concurrency":32,"seconds":15,"requests":1518,"req_per_s":101.2,"status":{"200":1518},"errors":0,"p50_ms":319.8,"p90_ms":363.6,"p99_ms":411.7,"max_ms":502.8,"kb_per_s":17,"success_pct":100}
+{"url":"http://127.0.0.1:8101/api/v1/public/categories","concurrency":32,"seconds":15,"requests":682,"req_per_s":45.5,"status":{"200":682},"errors":0,"p50_ms":729.7,"p90_ms":830.5,"p99_ms":946.1,"max_ms":1043.2,"kb_per_s":168,"success_pct":100}
+{"url":"http://127.0.0.1:8101/api/v1/public/catalog/search?q=vps","concurrency":32,"seconds":15,"requests":462,"req_per_s":30.8,"status":{"200":462},"errors":0,"p50_ms":1088.5,"p90_ms":1250.7,"p99_ms":1372.2,"max_ms":1441.8,"kb_per_s":780,"success_pct":100}

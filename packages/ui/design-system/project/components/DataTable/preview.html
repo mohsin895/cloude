@@ -1,0 +1,22 @@
+<!-- @dsCard group="Data" height=300 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>DataTable — preview</title></head>
+<body>
+<div id="root" class="nc-preview-col"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+var rows = [
+  { id: 'INV-2026-00184', svc: 'VPS Pro · annual', amt: 28800, st: 'unpaid' },
+  { id: 'INV-2026-00171', svc: 'Business Hosting', amt: 6500, st: 'paid' },
+  { id: 'INV-2026-00166', svc: 'GPU A-Series · monthly', amt: 50400, st: 'overdue' },
+  { id: 'INV-2026-00152', svc: 'Domain renewal', amt: 1450, st: 'paid' }];
+var cols = [
+  { key: 'id', header: 'Invoice', cell: function (r) { return h('span', { className: 'type-mono-sm' }, r.id); }, sortValue: function (r) { return r.id; } },
+  { key: 'svc', header: 'Service', cell: function (r) { return r.svc; }, hideBelow: 'sm' },
+  { key: 'amt', header: 'Amount', align: 'right', cell: function (r) { return U.formatMoney(r.amt, 'BDT', { decimals: 0 }); }, sortValue: function (r) { return r.amt; } },
+  { key: 'st', header: 'Status', cell: function (r) { return h(U.StatusPill, { status: r.st }); } }];
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { width: '100%' } }, h(U.DataTable, { caption: 'Recent invoices', showCaption: true, columns: cols, rows: rows, rowKey: function (r) { return r.id; } })));
+</script>
+</body>
+</html>

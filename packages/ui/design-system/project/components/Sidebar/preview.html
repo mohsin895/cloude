@@ -1,0 +1,16 @@
+<!-- @dsCard group="Navigation" height=420 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Sidebar — preview</title></head>
+<body>
+<div id="root" class="nc-preview-col"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { height: 388, display: 'flex' } }, h(U.Sidebar, { activeHref: '/services', header: h(U.Logo, { size: 'sm' }),
+  sections: [
+    { items: [{ label: 'Dashboard', href: '/dashboard', icon: h(U.Icon, { name: 'dashboard' }) }, { label: 'Services', href: '/services', icon: h(U.Icon, { name: 'services' }), badge: h(U.Badge, null, '8') }, { label: 'Domains', href: '/domains', icon: h(U.Icon, { name: 'domain' }) }] },
+    { title: 'Account', items: [{ label: 'Billing', href: '/billing', icon: h(U.Icon, { name: 'billing' }), badge: h(U.Badge, { tone: 'danger' }, '1') }, { label: 'Support', href: '/support', icon: h(U.Icon, { name: 'support' }) }, { label: 'Settings', href: '/settings', icon: h(U.Icon, { name: 'settings' }) }] }],
+  footer: h('div', { style: { display: 'flex', alignItems: 'center', gap: 12, padding: '0 8px' } }, h(U.Avatar, { name: 'Nur Uddin', size: 'sm' }), h('span', { className: 'type-label text-ink' }, 'Nelsis Limited')) })));
+</script>
+</body>
+</html>

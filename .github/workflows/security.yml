@@ -1,0 +1,24 @@
+name: security
+on:
+  push: { branches: [main] }
+  pull_request:
+  schedule: [{ cron: "17 3 * * 1" }]   # weekly: new advisories appear without code changes
+permissions: { contents: read }
+jobs:
+  dependencies:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with: { php-version: "8.3", tools: composer }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: cd apps/api && composer install --no-interaction --prefer-dist
+      - run: bash scripts/security/scan-dependencies.sh
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install detect-secrets
+      - run: bash scripts/security/scan-secrets.sh

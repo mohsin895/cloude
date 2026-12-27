@@ -1,0 +1,79 @@
+name: release
+
+# Build, scan and publish images on every push to main; deploy only through a manually approved environment.
+on:
+  push: { branches: [main], tags: ["v*"] }
+  workflow_dispatch:
+    inputs:
+      deploy: { description: "Deploy the built tag to production (needs environment approval)", type: boolean, default: false }
+
+permissions: { contents: read, packages: write }
+env:
+  REGISTRY: ghcr.io/${{ github.repository_owner }}
+
+jobs:
+  images:
+    runs-on: ubuntu-24.04
+    outputs: { tag: "${{ steps.t.outputs.tag }}" }
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env: { POSTGRES_USER: nelsis, POSTGRES_PASSWORD: nelsis, POSTGRES_DB: nelsis }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U nelsis" --health-interval 5s --health-retries 10
+      redis: { image: "redis:7-alpine", ports: ["6379:6379"] }
+    steps:
+      - uses: actions/checkout@v4
+      - id: t
+        run: echo "tag=${GITHUB_SHA::12}" >> "$GITHUB_OUTPUT"
+      - uses: docker/login-action@v3
+        with: { registry: ghcr.io, username: "${{ github.actor }}", password: "${{ secrets.GITHUB_TOKEN }}" }
+      # The Next.js build renders pages from catalog data, so a migrated API must answer while the web image builds.
+      - uses: shivammathur/setup-php@v2
+        with: { php-version: "8.3", extensions: "pdo_pgsql, redis, intl, bcmath", coverage: none }
+      - name: Start a throw-away API for the web build
+        working-directory: apps/api
+        run: |
+          composer install --no-interaction --prefer-dist --no-progress
+          cp .env.example .env && php artisan key:generate
+          sed -i 's/^DB_HOST=.*/DB_HOST=127.0.0.1/' .env
+          php artisan migrate --force && php artisan db:seed --force --class=IntegrationCatalogSeeder
+          (APP_ENV=local php artisan serve --host=127.0.0.1 --port=8101 &) ; sleep 5; curl -fsS http://127.0.0.1:8101/up
+      - name: Build and push api, web and nginx images
+        run: |
+          for pair in "api:deploy/docker/api.Dockerfile" "nginx:deploy/docker/nginx/Dockerfile"; do
+            n=${pair%%:*}; f=${pair#*:}
+            docker build -f "$f" -t "$REGISTRY/$n:${{ steps.t.outputs.tag }}" .
+          done
+          docker build --network host -f deploy/docker/web.Dockerfile \
+            --build-arg NELSIS_API_URL=http://127.0.0.1:8101 --build-arg NEXT_PUBLIC_SITE_URL=${{ vars.PUBLIC_SITE_URL }} \
+            -t "$REGISTRY/web:${{ steps.t.outputs.tag }}" .
+      - name: Scan images (fail on HIGH/CRITICAL with a fix available)
+        uses: aquasecurity/trivy-action@0.28.0
+        with: { image-ref: "${{ env.REGISTRY }}/api:${{ steps.t.outputs.tag }}", severity: "HIGH,CRITICAL", ignore-unfixed: true, exit-code: "1" }
+      - name: Scan web image
+        uses: aquasecurity/trivy-action@0.28.0
+        with: { image-ref: "${{ env.REGISTRY }}/web:${{ steps.t.outputs.tag }}", severity: "HIGH,CRITICAL", ignore-unfixed: true, exit-code: "1" }
+      - name: nginx configuration test
+        run: |
+          docker run --rm -e NELSIS_WEB_HOST=w.example.com -e NELSIS_API_HOST=a.example.com -e NELSIS_ORIGIN_AUTH_SECRET=0123456789abcdef \
+            -e NELSIS_WEB_CERT=/tmp/o.pem -e NELSIS_WEB_KEY=/tmp/o.key -e NELSIS_API_CERT=/tmp/o.pem -e NELSIS_API_KEY=/tmp/o.key \
+            --entrypoint sh "$REGISTRY/nginx:${{ steps.t.outputs.tag }}" \
+            -c 'openssl req -x509 -newkey rsa:2048 -nodes -days 1 -subj /CN=x -keyout /tmp/o.key -out /tmp/o.pem 2>/dev/null; envsubst "\$NELSIS_WEB_HOST \$NELSIS_API_HOST \$NELSIS_ORIGIN_AUTH_SECRET \$NELSIS_WEB_CERT \$NELSIS_WEB_KEY \$NELSIS_API_CERT \$NELSIS_API_KEY" < /etc/nginx/templates/nginx.conf.template > /etc/nginx/nginx.conf; getent hosts web >/dev/null 2>&1 || echo "127.0.0.1 web api" >> /etc/hosts; nginx -t'
+      - run: |
+          for n in api web nginx; do docker push "$REGISTRY/$n:${{ steps.t.outputs.tag }}"; done
+
+  deploy:
+    needs: images
+    if: github.ref == 'refs/heads/main' && inputs.deploy == true || startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-24.04
+    environment: production        # configure required reviewers on this environment: no deploy without a human approval
+    steps:
+      - name: Deploy over SSH (runs deploy.sh, which backs up, migrates, smoke-tests and rolls back on failure)
+        env:
+          SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          HOST: ${{ secrets.DEPLOY_HOST }}
+          KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh; printf '%s\n' "$SSH_KEY" > ~/.ssh/id; chmod 600 ~/.ssh/id; printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          ssh -i ~/.ssh/id "deploy@$HOST" "cd /opt/nelsis && git fetch --quiet origin && git checkout --quiet ${{ github.sha }} && deploy/scripts/deploy.sh ${{ needs.images.outputs.tag }}"

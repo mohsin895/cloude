@@ -1,0 +1,79 @@
+/* Tailwind v4 bridge: exposes NELSIS tokens as utilities (bg-surface, text-ink, rounded-lg, shadow-md…).
+   Import after tailwindcss and tokens.css. */
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  /* Reset Tailwind's default palette so only NELSIS tokens exist. */
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  --color-canvas: var(--canvas);
+  --color-canvas-subtle: var(--canvas-subtle);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-surface-glass: var(--surface-glass);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-line-glass: var(--line-glass);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-subtle: var(--ink-subtle);
+  --color-ink-inverse: var(--ink-inverse);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-ink: var(--primary-ink);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-soft-ink: var(--primary-soft-ink);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-ink: var(--danger-ink);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-grid: var(--chart-grid);
+  --color-brand-600: var(--brand-600);
+  --color-violet-500: var(--violet-500);
+  --color-navy-950: var(--navy-950);
+
+  --font-display: var(--font-display-stack);
+  --font-sans: var(--font-sans-stack);
+  --font-mono: var(--font-mono-stack);
+
+  /* Radius: Tailwind's rounded-* read --radius-*; tokens.css (unlayered) supplies the values. */
+
+
+  /* Literal copies of the motion easings (a var() of the same name would be a cycle). */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-enter: cubic-bezier(0, 0, 0, 1);
+  --ease-exit: cubic-bezier(0.3, 0, 1, 1);
+  --ease-emphasized: cubic-bezier(0.2, 0, 0, 1.15);
+
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+}
+
+/* Elevation: theme-aware shadows (light/dark values live in tokens.css). */
+@utility elevation-xs { box-shadow: var(--shadow-xs); }
+@utility elevation-sm { box-shadow: var(--shadow-sm); }
+@utility elevation-md { box-shadow: var(--shadow-md); }
+@utility elevation-lg { box-shadow: var(--shadow-lg); }
+@utility elevation-glow { box-shadow: var(--shadow-glow); }
+@utility elevation-none { box-shadow: none; }

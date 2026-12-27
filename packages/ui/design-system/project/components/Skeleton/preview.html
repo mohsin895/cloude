@@ -1,0 +1,12 @@
+<!-- @dsCard group="Feedback" height=130 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Skeleton — preview</title></head>
+<body>
+<div id="root" class="nc-preview"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { display: 'flex', gap: 12, alignItems: 'center', width: '100%', maxWidth: 420 } }, h(U.Skeleton, { shape: 'circle', className: 'size-10' }), h('div', { style: { flex: 1, display: 'grid', gap: 8 } }, h(U.Skeleton, { shape: 'text', className: 'w-full' }), h(U.Skeleton, { shape: 'text', className: 'w-3/5' }), h(U.Skeleton, { className: 'h-16 w-full' }))));
+</script>
+</body>
+</html>

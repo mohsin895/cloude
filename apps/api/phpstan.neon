@@ -1,0 +1,13 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 5
+    paths:
+        - app
+        - database/seeders
+    excludePaths:
+        - app/Core/Database/morph_map.php
+    # Runtime guards stay: Sanctum returns a TransientToken for cookie sessions despite its PHPDoc, and
+    # MoneyCast must reject floats that its PHPDoc says cannot arrive.
+    treatPhpDocTypesAsCertain: false

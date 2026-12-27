@@ -1,0 +1,16 @@
+<!-- @dsCard group="Feedback" height=240 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ToastProvider — preview</title></head>
+<body>
+<div id="root" class="nc-preview-col"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+function Demo() { var t = U.useToast();
+  return h('div', { style: { display: 'flex', gap: 12, flexWrap: 'wrap' } },
+    h(U.Button, { variant: 'secondary', onClick: function () { t.toast({ tone: 'success', title: 'Server rebooted', description: 'srv-sg-01 is back online.' }); } }, 'Success toast'),
+    h(U.Button, { variant: 'secondary', onClick: function () { t.toast({ tone: 'danger', title: 'Payment failed', description: 'Your card was declined. Try another method.' }); } }, 'Error toast')); }
+ReactDOM.createRoot(document.getElementById('root')).render(h(U.ToastProvider, null, h(Demo)));
+</script>
+</body>
+</html>

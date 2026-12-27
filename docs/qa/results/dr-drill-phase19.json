@@ -1,0 +1,41 @@
+{
+  "source_database": "nelsis",
+  "tables": 230,
+  "synthetic_audit_rows": 500000,
+  "source_size_bytes": 274439191,
+  "dump_size_bytes": 31933645,
+  "seconds": {
+    "clone_source": 0.34,
+    "dump": 1.82,
+    "restore": 2.82,
+    "verify": 1.19
+  },
+  "table_count_mismatches": [],
+  "content_fingerprint_equal": true,
+  "migrations": {
+    "source": 50,
+    "restored": 50
+  },
+  "unbalanced_ledger_transactions": 0,
+  "negative_invoice_sequences": 0,
+  "unvalidated_foreign_keys": 0,
+  "encrypted_columns": {
+    "right_key": {
+      "decrypted": 200,
+      "failed": 0
+    },
+    "wrong_key": {
+      "decrypted": 0,
+      "failed": 200
+    }
+  },
+  "not_covered": [
+    "WAL archiving and point-in-time recovery",
+    "pgBackRest repository encryption and retention",
+    "cross-region copy",
+    "production-size timings",
+    "object storage versioning"
+  ],
+  "passed": true,
+  "restore_throughput_mb_per_s": 92.8
+}

@@ -1,0 +1,12 @@
+<!-- @dsCard group="Forms" height=124 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Select — preview</title></head>
+<body>
+<div id="root" class="nc-preview-col"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { maxWidth: 320, width: '100%' } }, h(U.Field, { label: 'Data center' }, h(U.Select, { defaultValue: 'sg' }, h('option', { value: 'sg' }, 'Singapore'), h('option', { value: 'de' }, 'Frankfurt'), h('option', { value: 'us' }, 'New York')))));
+</script>
+</body>
+</html>

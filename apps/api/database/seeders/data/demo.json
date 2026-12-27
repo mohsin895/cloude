@@ -1,0 +1,3881 @@
+{
+ "categories": [
+  {
+   "slug": "shared-hosting",
+   "name": "Shared Hosting",
+   "kind": "hosting",
+   "summary": "Affordable hosting for personal and small business sites.",
+   "plans": [
+    {
+     "id": "shared-hosting-starter",
+     "slug": "starter",
+     "name": "Starter",
+     "tagline": null,
+     "category_slug": "shared-hosting",
+     "featured": false,
+     "specs": [
+      {
+       "key": "websites",
+       "label": "Websites",
+       "value": "1",
+       "unit": null
+      },
+      {
+       "key": "storage",
+       "label": "NVMe storage",
+       "value": "10",
+       "unit": "GB"
+      },
+      {
+       "key": "email",
+       "label": "Email accounts",
+       "value": "5",
+       "unit": null
+      },
+      {
+       "key": "bandwidth",
+       "label": "Bandwidth",
+       "value": "Unmetered",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Free SSL certificates",
+      "Daily backups",
+      "Email accounts",
+      "One-click app installer"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 14900,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 99,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 152000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 1199,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 278900,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 2299,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/shared-hosting/starter"
+    },
+    {
+     "id": "shared-hosting-plus",
+     "slug": "plus",
+     "name": "Plus",
+     "tagline": "Most chosen",
+     "category_slug": "shared-hosting",
+     "featured": true,
+     "specs": [
+      {
+       "key": "websites",
+       "label": "Websites",
+       "value": "5",
+       "unit": null
+      },
+      {
+       "key": "storage",
+       "label": "NVMe storage",
+       "value": "30",
+       "unit": "GB"
+      },
+      {
+       "key": "email",
+       "label": "Email accounts",
+       "value": "25",
+       "unit": null
+      },
+      {
+       "key": "bandwidth",
+       "label": "Bandwidth",
+       "value": "Unmetered",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Free SSL certificates",
+      "Daily backups",
+      "Email accounts",
+      "One-click app installer",
+      "Free domain for the first year"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 29900,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 199,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 305000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 2499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 559700,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 4599,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/shared-hosting/plus"
+    },
+    {
+     "id": "shared-hosting-pro",
+     "slug": "pro",
+     "name": "Pro",
+     "tagline": null,
+     "category_slug": "shared-hosting",
+     "featured": false,
+     "specs": [
+      {
+       "key": "websites",
+       "label": "Websites",
+       "value": "25",
+       "unit": null
+      },
+      {
+       "key": "storage",
+       "label": "NVMe storage",
+       "value": "75",
+       "unit": "GB"
+      },
+      {
+       "key": "email",
+       "label": "Email accounts",
+       "value": "100",
+       "unit": null
+      },
+      {
+       "key": "bandwidth",
+       "label": "Bandwidth",
+       "value": "Unmetered",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Free SSL certificates",
+      "Daily backups",
+      "Email accounts",
+      "One-click app installer",
+      "Free domain for the first year",
+      "Staging"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 49900,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 399,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 509000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 4199,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 934100,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 7699,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/shared-hosting/pro"
+    }
+   ]
+  },
+  {
+   "slug": "wordpress-hosting",
+   "name": "WordPress Hosting",
+   "kind": "hosting",
+   "summary": "Hosting tuned for WordPress and WooCommerce.",
+   "plans": [
+    {
+     "id": "wordpress-hosting-wp-starter",
+     "slug": "wp-starter",
+     "name": "WP Starter",
+     "tagline": null,
+     "category_slug": "wordpress-hosting",
+     "featured": false,
+     "specs": [
+      {
+       "key": "websites",
+       "label": "WordPress sites",
+       "value": "1",
+       "unit": null
+      },
+      {
+       "key": "storage",
+       "label": "NVMe storage",
+       "value": "20",
+       "unit": "GB"
+      },
+      {
+       "key": "php_workers",
+       "label": "PHP workers",
+       "value": "2",
+       "unit": null
+      },
+      {
+       "key": "visits",
+       "label": "Monthly visits guide",
+       "value": "25,000",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Staging site",
+      "Server-level caching",
+      "Automatic core updates",
+      "Daily backups"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 34900,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 299,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 356000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 2899,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 653300,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 5399,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/wordpress-hosting/wp-starter"
+    },
+    {
+     "id": "wordpress-hosting-wp-business",
+     "slug": "wp-business",
+     "name": "WP Business",
+     "tagline": null,
+     "category_slug": "wordpress-hosting",
+     "featured": true,
+     "specs": [
+      {
+       "key": "websites",
+       "label": "WordPress sites",
+       "value": "5",
+       "unit": null
+      },
+      {
+       "key": "storage",
+       "label": "NVMe storage",
+       "value": "60",
+       "unit": "GB"
+      },
+      {
+       "key": "php_workers",
+       "label": "PHP workers",
+       "value": "4",
+       "unit": null
+      },
+      {
+       "key": "visits",
+       "label": "Monthly visits guide",
+       "value": "100,000",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Staging site",
+      "Server-level caching",
+      "Automatic core updates",
+      "Daily backups",
+      "Malware scanning"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 69900,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 599,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 713000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 5799,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 1308500,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 10699,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/wordpress-hosting/wp-business"
+    },
+    {
+     "id": "wordpress-hosting-wp-store",
+     "slug": "wp-store",
+     "name": "WP Store",
+     "tagline": null,
+     "category_slug": "wordpress-hosting",
+     "featured": false,
+     "specs": [
+      {
+       "key": "websites",
+       "label": "WordPress sites",
+       "value": "10",
+       "unit": null
+      },
+      {
+       "key": "storage",
+       "label": "NVMe storage",
+       "value": "120",
+       "unit": "GB"
+      },
+      {
+       "key": "php_workers",
+       "label": "PHP workers",
+       "value": "8",
+       "unit": null
+      },
+      {
+       "key": "visits",
+       "label": "Monthly visits guide",
+       "value": "300,000",
+       "unit": null
+      }
+     ],
+     "features": [
+      "WooCommerce-optimised",
+      "Staging site",
+      "Server-level caching",
+      "Priority support"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 129000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 1099,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 1315800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 10799,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 2414900,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 19799,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/wordpress-hosting/wp-store"
+    }
+   ]
+  },
+  {
+   "slug": "cloud-hosting",
+   "name": "Cloud Hosting",
+   "kind": "hosting",
+   "summary": "Hosting with guaranteed CPU and RAM per account.",
+   "plans": [
+    {
+     "id": "cloud-hosting-cloud-1",
+     "slug": "cloud-1",
+     "name": "Cloud 1",
+     "tagline": null,
+     "category_slug": "cloud-hosting",
+     "featured": false,
+     "specs": [
+      {
+       "key": "cpu",
+       "label": "CPU cores",
+       "value": "2",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "3",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "NVMe storage",
+       "value": "100",
+       "unit": "GB"
+      },
+      {
+       "key": "websites",
+       "label": "Websites",
+       "value": "50",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Isolated resources",
+      "Free SSL",
+      "Daily backups",
+      "Dedicated IP"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 99000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 799,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 1009800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 8299,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 1853300,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 15199,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/cloud-hosting/cloud-1"
+    },
+    {
+     "id": "cloud-hosting-cloud-2",
+     "slug": "cloud-2",
+     "name": "Cloud 2",
+     "tagline": null,
+     "category_slug": "cloud-hosting",
+     "featured": true,
+     "specs": [
+      {
+       "key": "cpu",
+       "label": "CPU cores",
+       "value": "4",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "6",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "NVMe storage",
+       "value": "200",
+       "unit": "GB"
+      },
+      {
+       "key": "websites",
+       "label": "Websites",
+       "value": "100",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Isolated resources",
+      "Free SSL",
+      "Daily backups",
+      "Dedicated IP"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 179000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 1499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 1825800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 14999,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 3350900,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 27499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/cloud-hosting/cloud-2"
+    },
+    {
+     "id": "cloud-hosting-cloud-3",
+     "slug": "cloud-3",
+     "name": "Cloud 3",
+     "tagline": null,
+     "category_slug": "cloud-hosting",
+     "featured": false,
+     "specs": [
+      {
+       "key": "cpu",
+       "label": "CPU cores",
+       "value": "6",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "12",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "NVMe storage",
+       "value": "300",
+       "unit": "GB"
+      },
+      {
+       "key": "websites",
+       "label": "Websites",
+       "value": "300",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Isolated resources",
+      "Free SSL",
+      "Daily backups",
+      "Dedicated IP",
+      "Priority support"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 329000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 2699,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 3355800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 27499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 6158900,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 50499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/cloud-hosting/cloud-3"
+    }
+   ]
+  },
+  {
+   "slug": "reseller-hosting",
+   "name": "Reseller Hosting",
+   "kind": "hosting",
+   "summary": "White-label hosting for agencies.",
+   "plans": [
+    {
+     "id": "reseller-hosting-reseller-25",
+     "slug": "reseller-25",
+     "name": "Reseller 25",
+     "tagline": null,
+     "category_slug": "reseller-hosting",
+     "featured": false,
+     "specs": [
+      {
+       "key": "accounts",
+       "label": "Client accounts",
+       "value": "25",
+       "unit": null
+      },
+      {
+       "key": "storage",
+       "label": "NVMe storage",
+       "value": "100",
+       "unit": "GB"
+      },
+      {
+       "key": "bandwidth",
+       "label": "Bandwidth",
+       "value": "1",
+       "unit": "TB"
+      }
+     ],
+     "features": [
+      "White-label panel",
+      "Free SSL for all domains",
+      "Private nameservers"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 149000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 1199,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 1519800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 12499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 2789300,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 22899,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/reseller-hosting/reseller-25"
+    },
+    {
+     "id": "reseller-hosting-reseller-75",
+     "slug": "reseller-75",
+     "name": "Reseller 75",
+     "tagline": null,
+     "category_slug": "reseller-hosting",
+     "featured": true,
+     "specs": [
+      {
+       "key": "accounts",
+       "label": "Client accounts",
+       "value": "75",
+       "unit": null
+      },
+      {
+       "key": "storage",
+       "label": "NVMe storage",
+       "value": "250",
+       "unit": "GB"
+      },
+      {
+       "key": "bandwidth",
+       "label": "Bandwidth",
+       "value": "3",
+       "unit": "TB"
+      }
+     ],
+     "features": [
+      "White-label panel",
+      "Free SSL for all domains",
+      "Private nameservers",
+      "Daily backups"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 299000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 2499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 3049800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 24999,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 5597300,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 45899,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/reseller-hosting/reseller-75"
+    }
+   ]
+  },
+  {
+   "slug": "business-hosting",
+   "name": "Business Hosting",
+   "kind": "hosting",
+   "summary": "More resources and priority support.",
+   "plans": [
+    {
+     "id": "business-hosting-business",
+     "slug": "business",
+     "name": "Business",
+     "tagline": null,
+     "category_slug": "business-hosting",
+     "featured": true,
+     "specs": [
+      {
+       "key": "websites",
+       "label": "Websites",
+       "value": "50",
+       "unit": null
+      },
+      {
+       "key": "storage",
+       "label": "NVMe storage",
+       "value": "150",
+       "unit": "GB"
+      },
+      {
+       "key": "email",
+       "label": "Email accounts",
+       "value": "Unlimited",
+       "unit": null
+      },
+      {
+       "key": "processes",
+       "label": "Entry processes",
+       "value": "60",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Priority support",
+      "Off-site backups",
+      "Malware protection",
+      "Free migration"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 119000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 999,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 1213800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 9899,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 2227700,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 18299,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/business-hosting/business"
+    },
+    {
+     "id": "business-hosting-business-pro",
+     "slug": "business-pro",
+     "name": "Business Pro",
+     "tagline": null,
+     "category_slug": "business-hosting",
+     "featured": false,
+     "specs": [
+      {
+       "key": "websites",
+       "label": "Websites",
+       "value": "150",
+       "unit": null
+      },
+      {
+       "key": "storage",
+       "label": "NVMe storage",
+       "value": "300",
+       "unit": "GB"
+      },
+      {
+       "key": "email",
+       "label": "Email accounts",
+       "value": "Unlimited",
+       "unit": null
+      },
+      {
+       "key": "processes",
+       "label": "Entry processes",
+       "value": "120",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Priority support",
+      "Off-site backups",
+      "Malware protection",
+      "Free migration",
+      "Dedicated IP"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 219000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 1799,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 2233800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 18299,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 4099700,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 33599,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/business-hosting/business-pro"
+    }
+   ]
+  },
+  {
+   "slug": "vps",
+   "name": "VPS Hosting",
+   "kind": "server",
+   "summary": "Virtual servers with full root access.",
+   "plans": [
+    {
+     "id": "vps-vps-1",
+     "slug": "vps-1",
+     "name": "VPS 1",
+     "tagline": null,
+     "category_slug": "vps",
+     "featured": false,
+     "specs": [
+      {
+       "key": "cpu",
+       "label": "vCPU",
+       "value": "1",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "2",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "NVMe",
+       "value": "40",
+       "unit": "GB"
+      },
+      {
+       "key": "bandwidth",
+       "label": "Traffic",
+       "value": "2",
+       "unit": "TB"
+      }
+     ],
+     "features": [
+      "Root access",
+      "Dedicated IPv4",
+      "Snapshots"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 79000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 599,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "BDT",
+       "amount_minor": 229900,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "USD",
+       "amount_minor": 1899,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 805800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 6599,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/vps/vps-1"
+    },
+    {
+     "id": "vps-vps-2",
+     "slug": "vps-2",
+     "name": "VPS 2",
+     "tagline": "Best for most apps",
+     "category_slug": "vps",
+     "featured": true,
+     "specs": [
+      {
+       "key": "cpu",
+       "label": "vCPU",
+       "value": "2",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "4",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "NVMe",
+       "value": "80",
+       "unit": "GB"
+      },
+      {
+       "key": "bandwidth",
+       "label": "Traffic",
+       "value": "4",
+       "unit": "TB"
+      }
+     ],
+     "features": [
+      "Root access",
+      "Dedicated IPv4",
+      "Snapshots"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 145000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 1199,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "BDT",
+       "amount_minor": 422000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "USD",
+       "amount_minor": 3499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 1479000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 12099,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/vps/vps-2"
+    },
+    {
+     "id": "vps-vps-4",
+     "slug": "vps-4",
+     "name": "VPS 4",
+     "tagline": null,
+     "category_slug": "vps",
+     "featured": false,
+     "specs": [
+      {
+       "key": "cpu",
+       "label": "vCPU",
+       "value": "4",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "8",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "NVMe",
+       "value": "160",
+       "unit": "GB"
+      },
+      {
+       "key": "bandwidth",
+       "label": "Traffic",
+       "value": "6",
+       "unit": "TB"
+      }
+     ],
+     "features": [
+      "Root access",
+      "Dedicated IPv4",
+      "Snapshots",
+      "Weekly backups"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 269000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 2199,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "BDT",
+       "amount_minor": 782800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "USD",
+       "amount_minor": 6399,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 2743800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 22499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/vps/vps-4"
+    },
+    {
+     "id": "vps-vps-8",
+     "slug": "vps-8",
+     "name": "VPS 8",
+     "tagline": null,
+     "category_slug": "vps",
+     "featured": false,
+     "specs": [
+      {
+       "key": "cpu",
+       "label": "vCPU",
+       "value": "8",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "16",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "NVMe",
+       "value": "320",
+       "unit": "GB"
+      },
+      {
+       "key": "bandwidth",
+       "label": "Traffic",
+       "value": "8",
+       "unit": "TB"
+      }
+     ],
+     "features": [
+      "Root access",
+      "Dedicated IPv4",
+      "Snapshots",
+      "Weekly backups"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 499000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 4099,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "BDT",
+       "amount_minor": 1452100,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "USD",
+       "amount_minor": 11899,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 5089800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 41699,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/vps/vps-8"
+    }
+   ]
+  },
+  {
+   "slug": "vds",
+   "name": "VDS Hosting",
+   "kind": "server",
+   "summary": "Dedicated CPU cores with virtual flexibility.",
+   "plans": [
+    {
+     "id": "vds-vds-4",
+     "slug": "vds-4",
+     "name": "VDS 4",
+     "tagline": null,
+     "category_slug": "vds",
+     "featured": false,
+     "specs": [
+      {
+       "key": "cpu",
+       "label": "Dedicated cores",
+       "value": "4",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "16",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "NVMe",
+       "value": "240",
+       "unit": "GB"
+      },
+      {
+       "key": "bandwidth",
+       "label": "Traffic",
+       "value": "10",
+       "unit": "TB"
+      }
+     ],
+     "features": [
+      "Pinned physical cores",
+      "Guaranteed RAM",
+      "Root access",
+      "Snapshots"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 429000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 3499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "BDT",
+       "amount_minor": 1248400,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "USD",
+       "amount_minor": 10199,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 4375800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 35899,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/vds/vds-4"
+    },
+    {
+     "id": "vds-vds-8",
+     "slug": "vds-8",
+     "name": "VDS 8",
+     "tagline": null,
+     "category_slug": "vds",
+     "featured": true,
+     "specs": [
+      {
+       "key": "cpu",
+       "label": "Dedicated cores",
+       "value": "8",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "32",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "NVMe",
+       "value": "480",
+       "unit": "GB"
+      },
+      {
+       "key": "bandwidth",
+       "label": "Traffic",
+       "value": "20",
+       "unit": "TB"
+      }
+     ],
+     "features": [
+      "Pinned physical cores",
+      "Guaranteed RAM",
+      "Root access",
+      "Snapshots"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 799000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 6499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "BDT",
+       "amount_minor": 2325100,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "USD",
+       "amount_minor": 19099,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 8149800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 66799,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/vds/vds-8"
+    },
+    {
+     "id": "vds-vds-16",
+     "slug": "vds-16",
+     "name": "VDS 16",
+     "tagline": null,
+     "category_slug": "vds",
+     "featured": false,
+     "specs": [
+      {
+       "key": "cpu",
+       "label": "Dedicated cores",
+       "value": "16",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "64",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "NVMe",
+       "value": "960",
+       "unit": "GB"
+      },
+      {
+       "key": "bandwidth",
+       "label": "Traffic",
+       "value": "32",
+       "unit": "TB"
+      }
+     ],
+     "features": [
+      "Pinned physical cores",
+      "Guaranteed RAM",
+      "Root access",
+      "Snapshots",
+      "Backups included"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 1499000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 12299,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "BDT",
+       "amount_minor": 4362100,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "USD",
+       "amount_minor": 35799,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 15289800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 125299,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "limited",
+     "order_url": "https://portal.example.com/order/vds/vds-16"
+    }
+   ]
+  },
+  {
+   "slug": "dedicated",
+   "name": "Dedicated Servers",
+   "kind": "server",
+   "summary": "Single-tenant physical servers.",
+   "plans": [
+    {
+     "id": "dedicated-ds-e8",
+     "slug": "ds-e8",
+     "name": "DS E-8",
+     "tagline": null,
+     "category_slug": "dedicated",
+     "featured": false,
+     "specs": [
+      {
+       "key": "cpu",
+       "label": "CPU",
+       "value": "8 cores / 16 threads",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "64",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "Storage",
+       "value": "2 × 1 TB NVMe",
+       "unit": null
+      },
+      {
+       "key": "port",
+       "label": "Port",
+       "value": "1",
+       "unit": "Gbps"
+      }
+     ],
+     "features": [
+      "IPMI access",
+      "RAID 1",
+      "5 IPv4 addresses"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 1450000,
+       "setup_fee_minor": 300000,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 11899,
+       "setup_fee_minor": 2500,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "BDT",
+       "amount_minor": 4219500,
+       "setup_fee_minor": 300000,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "USD",
+       "amount_minor": 34599,
+       "setup_fee_minor": 2500,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 14790000,
+       "setup_fee_minor": 300000,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 121199,
+       "setup_fee_minor": 2500,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/dedicated/ds-e8"
+    },
+    {
+     "id": "dedicated-ds-e16",
+     "slug": "ds-e16",
+     "name": "DS E-16",
+     "tagline": null,
+     "category_slug": "dedicated",
+     "featured": true,
+     "specs": [
+      {
+       "key": "cpu",
+       "label": "CPU",
+       "value": "16 cores / 32 threads",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "128",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "Storage",
+       "value": "2 × 2 TB NVMe",
+       "unit": null
+      },
+      {
+       "key": "port",
+       "label": "Port",
+       "value": "1",
+       "unit": "Gbps"
+      }
+     ],
+     "features": [
+      "IPMI access",
+      "RAID 1",
+      "5 IPv4 addresses"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 2490000,
+       "setup_fee_minor": 300000,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 20399,
+       "setup_fee_minor": 2500,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "BDT",
+       "amount_minor": 7245900,
+       "setup_fee_minor": 300000,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "USD",
+       "amount_minor": 59399,
+       "setup_fee_minor": 2500,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 25398000,
+       "setup_fee_minor": 300000,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 208199,
+       "setup_fee_minor": 2500,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "fra",
+      "nyc",
+      "sin"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/dedicated/ds-e16"
+    },
+    {
+     "id": "dedicated-ds-s24",
+     "slug": "ds-s24",
+     "name": "DS S-24 Storage",
+     "tagline": null,
+     "category_slug": "dedicated",
+     "featured": false,
+     "specs": [
+      {
+       "key": "cpu",
+       "label": "CPU",
+       "value": "12 cores / 24 threads",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "96",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "Storage",
+       "value": "8 × 8 TB HDD + 2 × 1 TB NVMe",
+       "unit": null
+      },
+      {
+       "key": "port",
+       "label": "Port",
+       "value": "1",
+       "unit": "Gbps"
+      }
+     ],
+     "features": [
+      "IPMI access",
+      "RAID 6",
+      "Storage-optimised"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 2990000,
+       "setup_fee_minor": 500000,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 24499,
+       "setup_fee_minor": 4100,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "BDT",
+       "amount_minor": 8700900,
+       "setup_fee_minor": 500000,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "USD",
+       "amount_minor": 71299,
+       "setup_fee_minor": 4100,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 30498000,
+       "setup_fee_minor": 500000,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 249999,
+       "setup_fee_minor": 4100,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "fra"
+     ],
+     "availability": "limited",
+     "order_url": "https://portal.example.com/order/dedicated/ds-s24"
+    }
+   ]
+  },
+  {
+   "slug": "gpu",
+   "name": "GPU Servers",
+   "kind": "server",
+   "summary": "Accelerated compute for AI and rendering.",
+   "plans": [
+    {
+     "id": "gpu-gpu-1x",
+     "slug": "gpu-1x",
+     "name": "GPU 1×",
+     "tagline": null,
+     "category_slug": "gpu",
+     "featured": false,
+     "specs": [
+      {
+       "key": "gpu",
+       "label": "GPU",
+       "value": "1 × data-center GPU, 24 GB",
+       "unit": null
+      },
+      {
+       "key": "cpu",
+       "label": "CPU",
+       "value": "16",
+       "unit": "vCPU"
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "64",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "NVMe",
+       "value": "1",
+       "unit": "TB"
+      }
+     ],
+     "features": [
+      "Dedicated GPU",
+      "CUDA drivers on request",
+      "Root access"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 3900000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 31999,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "BDT",
+       "amount_minor": 11349000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "USD",
+       "amount_minor": 92999,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 39780000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 326099,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "fra",
+      "nyc"
+     ],
+     "availability": "limited",
+     "order_url": "https://portal.example.com/order/gpu/gpu-1x"
+    },
+    {
+     "id": "gpu-gpu-2x",
+     "slug": "gpu-2x",
+     "name": "GPU 2×",
+     "tagline": null,
+     "category_slug": "gpu",
+     "featured": true,
+     "specs": [
+      {
+       "key": "gpu",
+       "label": "GPU",
+       "value": "2 × data-center GPU, 48 GB each",
+       "unit": null
+      },
+      {
+       "key": "cpu",
+       "label": "CPU",
+       "value": "32",
+       "unit": "vCPU"
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "128",
+       "unit": "GB"
+      },
+      {
+       "key": "storage",
+       "label": "NVMe",
+       "value": "2",
+       "unit": "TB"
+      }
+     ],
+     "features": [
+      "Dedicated GPUs",
+      "CUDA drivers on request",
+      "Root access",
+      "Private networking"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 7400000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 60699,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "BDT",
+       "amount_minor": 21534000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "quarterly",
+       "currency": "USD",
+       "amount_minor": 176499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 75480000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 618699,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "fra"
+     ],
+     "availability": "limited",
+     "order_url": "https://portal.example.com/order/gpu/gpu-2x"
+    },
+    {
+     "id": "gpu-gpu-8x",
+     "slug": "gpu-8x",
+     "name": "GPU 8× cluster node",
+     "tagline": null,
+     "category_slug": "gpu",
+     "featured": false,
+     "specs": [
+      {
+       "key": "gpu",
+       "label": "GPU",
+       "value": "8 × data-center GPU",
+       "unit": null
+      },
+      {
+       "key": "cpu",
+       "label": "CPU",
+       "value": "Quoted",
+       "unit": null
+      },
+      {
+       "key": "ram",
+       "label": "RAM",
+       "value": "Quoted",
+       "unit": null
+      },
+      {
+       "key": "storage",
+       "label": "NVMe",
+       "value": "Quoted",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Quoted to your workload",
+      "Multi-GPU interconnect where available"
+     ],
+     "prices": [],
+     "locations": [
+      "fra"
+     ],
+     "availability": "quote",
+     "order_url": "https://portal.example.com/order/gpu/gpu-8x"
+    }
+   ]
+  },
+  {
+   "slug": "custom",
+   "name": "Custom Servers",
+   "kind": "server",
+   "summary": "Quoted builds to your specification.",
+   "plans": []
+  },
+  {
+   "slug": "business-email",
+   "name": "Business Email",
+   "kind": "email",
+   "summary": "Email on your own domain.",
+   "plans": [
+    {
+     "id": "business-email-mail-basic",
+     "slug": "mail-basic",
+     "name": "Mail Basic",
+     "tagline": "Per mailbox",
+     "category_slug": "business-email",
+     "featured": false,
+     "specs": [
+      {
+       "key": "storage",
+       "label": "Storage per mailbox",
+       "value": "10",
+       "unit": "GB"
+      },
+      {
+       "key": "aliases",
+       "label": "Aliases",
+       "value": "10",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Spam and virus filtering",
+      "Webmail",
+      "IMAP/SMTP"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 9900,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 99,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 101000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 799,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 185300,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 1499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/business-email/mail-basic"
+    },
+    {
+     "id": "business-email-mail-pro",
+     "slug": "mail-pro",
+     "name": "Mail Pro",
+     "tagline": "Per mailbox",
+     "category_slug": "business-email",
+     "featured": true,
+     "specs": [
+      {
+       "key": "storage",
+       "label": "Storage per mailbox",
+       "value": "50",
+       "unit": "GB"
+      },
+      {
+       "key": "aliases",
+       "label": "Aliases",
+       "value": "50",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Spam and virus filtering",
+      "Webmail",
+      "IMAP/SMTP",
+      "Calendar and contacts"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 19900,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 199,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 203000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 1699,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 372500,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 3099,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/business-email/mail-pro"
+    }
+   ]
+  },
+  {
+   "slug": "ssl",
+   "name": "SSL Certificates",
+   "kind": "addon",
+   "summary": "DV, OV, EV and wildcard certificates.",
+   "plans": [
+    {
+     "id": "ssl-dv",
+     "slug": "dv",
+     "name": "Domain Validated",
+     "tagline": null,
+     "category_slug": "ssl",
+     "featured": false,
+     "specs": [
+      {
+       "key": "validation",
+       "label": "Validation",
+       "value": "Domain",
+       "unit": null
+      },
+      {
+       "key": "issuance",
+       "label": "Typical issuance",
+       "value": "Minutes",
+       "unit": null
+      }
+     ],
+     "features": [
+      "One domain + www",
+      "Installation help"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 15000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 99,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 153000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 1299,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 280800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 2299,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/ssl/dv"
+    },
+    {
+     "id": "ssl-ov",
+     "slug": "ov",
+     "name": "Organization Validated",
+     "tagline": null,
+     "category_slug": "ssl",
+     "featured": true,
+     "specs": [
+      {
+       "key": "validation",
+       "label": "Validation",
+       "value": "Organisation",
+       "unit": null
+      },
+      {
+       "key": "issuance",
+       "label": "Typical issuance",
+       "value": "1–3 business days",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Company name in certificate",
+      "Installation help"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 60000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 612000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 4999,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 1123200,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 9199,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/ssl/ov"
+    },
+    {
+     "id": "ssl-wildcard",
+     "slug": "wildcard",
+     "name": "Wildcard DV",
+     "tagline": null,
+     "category_slug": "ssl",
+     "featured": false,
+     "specs": [
+      {
+       "key": "validation",
+       "label": "Validation",
+       "value": "Domain",
+       "unit": null
+      },
+      {
+       "key": "coverage",
+       "label": "Coverage",
+       "value": "*.yourdomain.com",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Unlimited first-level subdomains",
+      "Installation help"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 90000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 699,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 918000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 7499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 1684800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 13799,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/ssl/wildcard"
+    }
+   ]
+  },
+  {
+   "slug": "cdn",
+   "name": "CDN Services",
+   "kind": "addon",
+   "summary": "Edge caching and delivery.",
+   "plans": [
+    {
+     "id": "cdn-cdn-start",
+     "slug": "cdn-start",
+     "name": "CDN Start",
+     "tagline": null,
+     "category_slug": "cdn",
+     "featured": false,
+     "specs": [
+      {
+       "key": "bandwidth",
+       "label": "Included transfer",
+       "value": "500",
+       "unit": "GB"
+      },
+      {
+       "key": "zones",
+       "label": "Zones",
+       "value": "1",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Edge caching",
+      "Free edge SSL",
+      "Instant purge"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 39000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 299,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 397800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 3299,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 730100,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 5999,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/cdn/cdn-start"
+    },
+    {
+     "id": "cdn-cdn-grow",
+     "slug": "cdn-grow",
+     "name": "CDN Grow",
+     "tagline": null,
+     "category_slug": "cdn",
+     "featured": true,
+     "specs": [
+      {
+       "key": "bandwidth",
+       "label": "Included transfer",
+       "value": "2",
+       "unit": "TB"
+      },
+      {
+       "key": "zones",
+       "label": "Zones",
+       "value": "5",
+       "unit": null
+      }
+     ],
+     "features": [
+      "Edge caching",
+      "Free edge SSL",
+      "Instant purge",
+      "Analytics"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 119000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 999,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 1213800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 9899,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 2227700,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 18299,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/cdn/cdn-grow"
+    }
+   ]
+  },
+  {
+   "slug": "backup",
+   "name": "Backup Services",
+   "kind": "addon",
+   "summary": "Off-site encrypted backups.",
+   "plans": [
+    {
+     "id": "backup-backup-100",
+     "slug": "backup-100",
+     "name": "Backup 100",
+     "tagline": null,
+     "category_slug": "backup",
+     "featured": false,
+     "specs": [
+      {
+       "key": "storage",
+       "label": "Backup storage",
+       "value": "100",
+       "unit": "GB"
+      },
+      {
+       "key": "retention",
+       "label": "Retention",
+       "value": "30",
+       "unit": "days"
+      }
+     ],
+     "features": [
+      "Encrypted",
+      "Self-service restore",
+      "Failure alerts"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 29000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 199,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 295800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 2399,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 542900,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 4499,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/backup/backup-100"
+    },
+    {
+     "id": "backup-backup-500",
+     "slug": "backup-500",
+     "name": "Backup 500",
+     "tagline": null,
+     "category_slug": "backup",
+     "featured": true,
+     "specs": [
+      {
+       "key": "storage",
+       "label": "Backup storage",
+       "value": "500",
+       "unit": "GB"
+      },
+      {
+       "key": "retention",
+       "label": "Retention",
+       "value": "90",
+       "unit": "days"
+      }
+     ],
+     "features": [
+      "Encrypted",
+      "Self-service restore",
+      "Failure alerts",
+      "Weekly restore test"
+     ],
+     "prices": [
+      {
+       "cycle": "monthly",
+       "currency": "BDT",
+       "amount_minor": 99000,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "monthly",
+       "currency": "USD",
+       "amount_minor": 799,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "BDT",
+       "amount_minor": 1009800,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "annual",
+       "currency": "USD",
+       "amount_minor": 8299,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "BDT",
+       "amount_minor": 1853300,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      },
+      {
+       "cycle": "biennial",
+       "currency": "USD",
+       "amount_minor": 15199,
+       "setup_fee_minor": 0,
+       "regular_amount_minor": null
+      }
+     ],
+     "locations": [
+      "sin",
+      "fra",
+      "nyc"
+     ],
+     "availability": "available",
+     "order_url": "https://portal.example.com/order/backup/backup-500"
+    }
+   ]
+  },
+  {
+   "slug": "managed-cloud",
+   "name": "Managed Cloud",
+   "kind": "service",
+   "summary": "Infrastructure managed by our engineers.",
+   "plans": []
+  }
+ ],
+ "locations": [
+  {
+   "code": "sin",
+   "city": "Singapore",
+   "country": "Singapore",
+   "country_code": "SG",
+   "region": "asia",
+   "lat": 1.35,
+   "lon": 103.82,
+   "products": [
+    "vps",
+    "vds",
+    "dedicated",
+    "cloud-hosting",
+    "shared-hosting"
+   ],
+   "status": "live"
+  },
+  {
+   "code": "bom",
+   "city": "Mumbai",
+   "country": "India",
+   "country_code": "IN",
+   "region": "asia",
+   "lat": 19.08,
+   "lon": 72.88,
+   "products": [
+    "vps",
+    "cloud-hosting"
+   ],
+   "status": "live"
+  },
+  {
+   "code": "fra",
+   "city": "Frankfurt",
+   "country": "Germany",
+   "country_code": "DE",
+   "region": "europe",
+   "lat": 50.11,
+   "lon": 8.68,
+   "products": [
+    "vps",
+    "vds",
+    "dedicated",
+    "gpu",
+    "cloud-hosting"
+   ],
+   "status": "live"
+  },
+  {
+   "code": "lon",
+   "city": "London",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "region": "europe",
+   "lat": 51.51,
+   "lon": -0.13,
+   "products": [
+    "vps",
+    "cloud-hosting"
+   ],
+   "status": "live"
+  },
+  {
+   "code": "nyc",
+   "city": "New York",
+   "country": "United States",
+   "country_code": "US",
+   "region": "north-america",
+   "lat": 40.71,
+   "lon": -74.01,
+   "products": [
+    "vps",
+    "vds",
+    "dedicated",
+    "gpu"
+   ],
+   "status": "live"
+  },
+  {
+   "code": "dac",
+   "city": "Dhaka",
+   "country": "Bangladesh",
+   "country_code": "BD",
+   "region": "asia",
+   "lat": 23.81,
+   "lon": 90.41,
+   "products": [
+    "shared-hosting",
+    "business-email"
+   ],
+   "status": "coming_soon"
+  }
+ ],
+ "tlds": [
+  {
+   "tld": ".com",
+   "privacy_available": true,
+   "promo": false,
+   "manual": false,
+   "prices": [
+    {
+     "currency": "BDT",
+     "register_minor": 145000,
+     "renew_minor": 165000,
+     "transfer_minor": 155000
+    },
+    {
+     "currency": "USD",
+     "register_minor": 1189,
+     "renew_minor": 1352,
+     "transfer_minor": 1270
+    }
+   ]
+  },
+  {
+   "tld": ".net",
+   "privacy_available": true,
+   "promo": false,
+   "manual": false,
+   "prices": [
+    {
+     "currency": "BDT",
+     "register_minor": 165000,
+     "renew_minor": 185000,
+     "transfer_minor": 175000
+    },
+    {
+     "currency": "USD",
+     "register_minor": 1352,
+     "renew_minor": 1516,
+     "transfer_minor": 1434
+    }
+   ]
+  },
+  {
+   "tld": ".org",
+   "privacy_available": true,
+   "promo": false,
+   "manual": false,
+   "prices": [
+    {
+     "currency": "BDT",
+     "register_minor": 155000,
+     "renew_minor": 175000,
+     "transfer_minor": 165000
+    },
+    {
+     "currency": "USD",
+     "register_minor": 1270,
+     "renew_minor": 1434,
+     "transfer_minor": 1352
+    }
+   ]
+  },
+  {
+   "tld": ".xyz",
+   "privacy_available": true,
+   "promo": true,
+   "manual": false,
+   "prices": [
+    {
+     "currency": "BDT",
+     "register_minor": 25000,
+     "renew_minor": 165000,
+     "transfer_minor": 150000
+    },
+    {
+     "currency": "USD",
+     "register_minor": 205,
+     "renew_minor": 1352,
+     "transfer_minor": 1230
+    }
+   ]
+  },
+  {
+   "tld": ".io",
+   "privacy_available": true,
+   "promo": false,
+   "manual": false,
+   "prices": [
+    {
+     "currency": "BDT",
+     "register_minor": 520000,
+     "renew_minor": 590000,
+     "transfer_minor": 550000
+    },
+    {
+     "currency": "USD",
+     "register_minor": 4262,
+     "renew_minor": 4836,
+     "transfer_minor": 4508
+    }
+   ]
+  },
+  {
+   "tld": ".co",
+   "privacy_available": true,
+   "promo": false,
+   "manual": false,
+   "prices": [
+    {
+     "currency": "BDT",
+     "register_minor": 320000,
+     "renew_minor": 360000,
+     "transfer_minor": 340000
+    },
+    {
+     "currency": "USD",
+     "register_minor": 2623,
+     "renew_minor": 2951,
+     "transfer_minor": 2787
+    }
+   ]
+  },
+  {
+   "tld": ".info",
+   "privacy_available": true,
+   "promo": true,
+   "manual": false,
+   "prices": [
+    {
+     "currency": "BDT",
+     "register_minor": 45000,
+     "renew_minor": 240000,
+     "transfer_minor": 220000
+    },
+    {
+     "currency": "USD",
+     "register_minor": 369,
+     "renew_minor": 1967,
+     "transfer_minor": 1803
+    }
+   ]
+  },
+  {
+   "tld": ".online",
+   "privacy_available": true,
+   "promo": true,
+   "manual": false,
+   "prices": [
+    {
+     "currency": "BDT",
+     "register_minor": 35000,
+     "renew_minor": 380000,
+     "transfer_minor": 350000
+    },
+    {
+     "currency": "USD",
+     "register_minor": 287,
+     "renew_minor": 3115,
+     "transfer_minor": 2869
+    }
+   ]
+  },
+  {
+   "tld": ".store",
+   "privacy_available": true,
+   "promo": true,
+   "manual": false,
+   "prices": [
+    {
+     "currency": "BDT",
+     "register_minor": 45000,
+     "renew_minor": 520000,
+     "transfer_minor": 490000
+    },
+    {
+     "currency": "USD",
+     "register_minor": 369,
+     "renew_minor": 4262,
+     "transfer_minor": 4016
+    }
+   ]
+  },
+  {
+   "tld": ".tech",
+   "privacy_available": true,
+   "promo": true,
+   "manual": false,
+   "prices": [
+    {
+     "currency": "BDT",
+     "register_minor": 65000,
+     "renew_minor": 560000,
+     "transfer_minor": 530000
+    },
+    {
+     "currency": "USD",
+     "register_minor": 533,
+     "renew_minor": 4590,
+     "transfer_minor": 4344
+    }
+   ]
+  },
+  {
+   "tld": ".com.bd",
+   "privacy_available": false,
+   "promo": false,
+   "manual": true,
+   "prices": [
+    {
+     "currency": "BDT",
+     "register_minor": null,
+     "renew_minor": null,
+     "transfer_minor": null
+    }
+   ]
+  }
+ ],
+ "posts": [
+  {
+   "slug": "vps-vs-vds-which-to-choose",
+   "title": "VPS vs VDS: which one should you choose?",
+   "excerpt": "Both give you root access and your own IP. The difference is what happens to performance when the host is busy.",
+   "category": "Servers",
+   "author": "NELSIS Engineering",
+   "published_at": "2026-12-10",
+   "updated_at": "2026-12-10",
+   "reading_minutes": 6,
+   "body_md": "A **VPS** (virtual private server) and a **VDS** (virtual dedicated server) look the same from the inside: a Linux machine with root access, an IP address and resources listed on the plan. The difference is how the CPU is allocated.\n\n## How a VPS allocates CPU\n\nOn a VPS, your virtual CPUs are scheduled across a pool of physical cores that several virtual machines share. Most of the time this is invisible, and it is what makes VPS plans good value. Under sustained load from neighbours, though, your share of CPU time can vary.\n\n## How a VDS allocates CPU\n\nOn a VDS, specific physical cores are reserved for your server. Nobody else's workload runs on them, so CPU performance stays consistent whatever the time of day. RAM is guaranteed rather than overcommitted.\n\n## Choose a VPS when\n\n- You run websites, APIs, staging environments or side projects\n- Cost matters more than squeezing out the last few percent of consistency\n- Your load is bursty rather than constant\n\n## Choose a VDS when\n\n- You run a production database or ERP used by many people at once\n- Latency jitter hurts you: game servers, VoIP, trading or real-time APIs\n- You want dedicated-server consistency without waiting for hardware\n\nYou can compare both side by side on the [Compare Plans](/compare) page."
+  },
+  {
+   "slug": "email-deliverability-spf-dkim-dmarc",
+   "title": "Why your business emails land in spam, and the three DNS records that fix it",
+   "excerpt": "SPF, DKIM and DMARC tell receiving servers your mail is genuine. Here is what each record does.",
+   "category": "Email",
+   "author": "NELSIS Support",
+   "published_at": "2026-12-05",
+   "updated_at": "2026-12-05",
+   "reading_minutes": 5,
+   "body_md": "If customers say your invoices or replies end up in spam, the cause is usually missing or broken authentication records.\n\n## SPF\n\nSPF lists the servers allowed to send mail for your domain. It is a TXT record such as `v=spf1 include:<provider> ~all`. Keep one SPF record per domain; two records break it.\n\n## DKIM\n\nDKIM adds a cryptographic signature to every message. The receiving server checks it against a public key in your DNS. If the message was altered on the way, the check fails.\n\n## DMARC\n\nDMARC tells receivers what to do when SPF or DKIM fail, and where to send reports. Start with `p=none` to collect reports, then move to `quarantine` or `reject` once legitimate mail passes.\n\n## Checklist\n\n1. Publish exactly one SPF record\n2. Enable DKIM in your mail provider and publish the key\n3. Add a DMARC record starting at `p=none`\n4. Review reports for two weeks, then tighten the policy\n\nIf your domain uses NELSIS DNS with Business Email, we publish these records for you."
+  },
+  {
+   "slug": "choosing-a-server-location",
+   "title": "How to choose a server location for your users",
+   "excerpt": "Distance adds latency to every request. Pick a location close to most of your visitors, then use a CDN for the rest.",
+   "category": "Infrastructure",
+   "author": "NELSIS Engineering",
+   "published_at": "2026-11-28",
+   "updated_at": "2026-11-28",
+   "reading_minutes": 4,
+   "body_md": "Every request your visitor makes travels to your server and back. The further away it is, the longer each round trip takes, and a page needs many of them.\n\n## Start with where your users are\n\nLook at your analytics. If most visitors are in one region, host there. A site for customers in Bangladesh and South Asia usually performs best from a nearby Asian location.\n\n## Then think about your data\n\nSome industries have rules about where customer data may be stored. Check your obligations before choosing.\n\n## Use a CDN for everyone else\n\nA CDN caches static files near visitors worldwide, so a single server location can still feel fast to an international audience.\n\n## Measure, do not guess\n\nTest response times from where your users are before and after a move. See our [locations](/data-centers) for what is available."
+  }
+ ],
+ "kb": [
+  {
+   "slug": "getting-started",
+   "name": "Getting started",
+   "description": "Your account, first order and the customer portal.",
+   "articles": [
+    {
+     "slug": "verify-your-account",
+     "title": "Verify your email and secure your account",
+     "summary": "Confirm your email address and turn on two-factor authentication.",
+     "updated_at": "2026-12-01",
+     "body_md": "1. Open the verification email we sent when you registered and click the link. It expires after 24 hours; you can request a new one from the portal.\n2. Go to **Account → Security** and choose **Enable two-factor authentication**.\n3. Scan the QR code with an authenticator app and enter the 6-digit code.\n4. Save your recovery codes somewhere safe. Each code works once.\n\nIf you lose access to your authenticator and your recovery codes, contact support from your registered email address."
+    },
+    {
+     "slug": "pay-an-invoice",
+     "title": "Pay an invoice",
+     "summary": "Pay with local payment methods, bank transfer or wallet credit.",
+     "updated_at": "2026-12-01",
+     "body_md": "1. Open **Billing → Invoices** and select the unpaid invoice.\n2. Choose **Pay invoice** and pick a payment method.\n3. You are sent to the payment provider's secure page. NELSIS never sees your card details.\n4. After payment, return to the portal. The invoice is marked paid once the provider confirms the payment to our servers, usually within a minute.\n\n**Bank transfer:** use the reference shown on the invoice and upload your transfer receipt. Our billing team verifies it during business hours."
+    }
+   ]
+  },
+  {
+   "slug": "domains-dns",
+   "name": "Domains and DNS",
+   "description": "Nameservers, DNS records, transfers and renewals.",
+   "articles": [
+    {
+     "slug": "change-nameservers",
+     "title": "Point your domain to NELSIS nameservers",
+     "summary": "Update nameservers at your registrar so your domain uses NELSIS hosting and DNS.",
+     "updated_at": "2026-11-20",
+     "body_md": "Your welcome email lists the nameservers for your hosting account.\n\n1. Sign in at the registrar where your domain is registered.\n2. Find **Nameservers** or **DNS settings** for the domain.\n3. Choose custom nameservers and enter the NELSIS nameservers exactly as listed.\n4. Save. Changes can take up to 24–48 hours to reach every network, often much less.\n\nIf your domain is registered with NELSIS, go to **Domains → Nameservers** in the portal instead."
+    },
+    {
+     "slug": "transfer-a-domain-in",
+     "title": "Transfer a domain to NELSIS",
+     "summary": "Unlock, get the authorization code and start the transfer.",
+     "updated_at": "2026-11-20",
+     "body_md": "1. At your current registrar, **unlock** the domain and request the **authorization (EPP) code**.\n2. Make sure the registrant email is current: some registries send an approval email.\n3. Run the [transfer checker](/domains/transfer), enter the code and pay the transfer fee.\n4. The transfer usually completes within 5–7 days. Your website and email keep working as long as nameservers stay the same."
+    }
+   ]
+  },
+  {
+   "slug": "email",
+   "name": "Email",
+   "description": "Mailboxes, mail apps and deliverability.",
+   "articles": [
+    {
+     "slug": "set-up-email-on-phone",
+     "title": "Set up your business email on a phone",
+     "summary": "IMAP and SMTP settings for iPhone and Android mail apps.",
+     "updated_at": "2026-11-15",
+     "body_md": "Use these settings in your phone's mail app (the exact hostnames are in your portal under **Email → Connection settings**):\n\n| Setting | Value |\n| --- | --- |\n| Incoming (IMAP) port | 993, SSL/TLS |\n| Outgoing (SMTP) port | 465, SSL/TLS |\n| Username | Your full email address |\n| Password | Your mailbox password |\n\nIf sending fails, check that SMTP authentication is turned on."
+    },
+    {
+     "slug": "add-spf-dkim-dmarc",
+     "title": "Add SPF, DKIM and DMARC records",
+     "summary": "Authenticate your domain so mail reaches the inbox.",
+     "updated_at": "2026-11-15",
+     "body_md": "Open **Email → Domain authentication** in the portal to see the exact records for your domain. If your domain uses NELSIS DNS, select **Publish records** and we add them for you. Otherwise, add each record at your DNS provider, then select **Check records**. Read the [blog guide](/blog/email-deliverability-spf-dkim-dmarc) for background."
+    }
+   ]
+  }
+ ],
+ "pages": {
+  "terms-of-service": {
+   "slug": "terms-of-service",
+   "title": "Terms of Service",
+   "status": "draft",
+   "version": "0.1-draft",
+   "effective_date": null,
+   "updated_at": "2026-12-19",
+   "body_md": "> **Draft for legal review.** This text is a working draft prepared for Nelsis Limited's legal advisers. It is not yet in force and will be replaced by the approved version.\n\n## 1. Who we are\n\nNELSIS CLOUD is a service of Nelsis Limited, a company registered in Bangladesh (\"Nelsis\", \"we\").\n\n## 2. Your account\n\nYou must give accurate information, keep your login credentials secure, and are responsible for activity under your account. You must be legally able to enter into contracts.\n\n## 3. Orders and payment\n\nServices are activated after payment is verified by the payment provider. Prices, billing cycles and renewal terms are shown at checkout. Recurring services renew automatically unless you turn off auto-renewal or cancel before the renewal date.\n\n## 4. Acceptable use\n\nYou agree to follow the [Acceptable Use Policy](/legal/acceptable-use-policy). We may suspend services that breach it.\n\n## 5. Your content and data\n\nYou keep ownership of your content. You are responsible for keeping your own backups unless a backup service is part of your plan.\n\n## 6. Suspension and termination\n\n[To be completed by counsel: notice periods, grounds, data retention after termination.]\n\n## 7. Liability\n\n[To be completed by counsel.]\n\n## 8. Governing law\n\n[To be completed by counsel.]"
+  },
+  "privacy-policy": {
+   "slug": "privacy-policy",
+   "title": "Privacy Policy",
+   "status": "draft",
+   "version": "0.1-draft",
+   "effective_date": null,
+   "updated_at": "2026-12-19",
+   "body_md": "> **Draft for legal review.** This text is a working draft prepared for Nelsis Limited's legal advisers. It is not yet in force and will be replaced by the approved version.\n\n## What we collect\n\n- Account details: name, email, phone, company and billing address\n- Billing records: invoices and payment references (card details are handled by payment providers and never stored by us)\n- Service data: logs needed to run and secure your services\n- Website analytics, only with your consent where consent is required\n\n## Why we use it\n\nTo provide and bill for services, keep accounts secure, meet legal obligations and, with consent, improve our website.\n\n## Who we share it with\n\nPayment providers, domain registries and registrars, and infrastructure providers needed to deliver your services, under appropriate agreements.\n\n## Your choices\n\nYou can access, correct or export your data and close your account from the portal or by contacting us. [Retention periods and legal bases to be completed by counsel.]"
+  },
+  "refund-policy": {
+   "slug": "refund-policy",
+   "title": "Refund Policy",
+   "status": "draft",
+   "version": "0.1-draft",
+   "effective_date": null,
+   "updated_at": "2026-12-19",
+   "body_md": "> **Draft for legal review.** This text is a working draft prepared for Nelsis Limited's legal advisers. It is not yet in force and will be replaced by the approved version.\n\n## Hosting\n\n[Money-back window to be confirmed by Nelsis Limited.]\n\n## Servers\n\n[Terms for VPS, VDS, dedicated and GPU servers to be confirmed.]\n\n## Non-refundable items\n\n- Domain registrations, renewals and transfers once submitted to the registry\n- Third-party licences and SSL certificates once issued\n- Setup fees for custom hardware\n\n## How refunds are paid\n\nApproved refunds go back to the original payment method where the provider supports it, or to your account wallet."
+  },
+  "acceptable-use-policy": {
+   "slug": "acceptable-use-policy",
+   "title": "Acceptable Use Policy",
+   "status": "draft",
+   "version": "0.1-draft",
+   "effective_date": null,
+   "updated_at": "2026-12-19",
+   "body_md": "> **Draft for legal review.** This text is a working draft prepared for Nelsis Limited's legal advisers. It is not yet in force and will be replaced by the approved version.\n\nYou may not use NELSIS CLOUD services to:\n\n- Send unsolicited bulk email or operate open relays\n- Host phishing pages, malware or content that infringes others' rights\n- Attack, scan or disrupt other networks or systems\n- Mine cryptocurrency\n- Host content that is illegal in Bangladesh or in the country where the server is located\n\nWe investigate abuse reports and may suspend services to protect our network and other customers. Report abuse through the [contact page](/contact) with the topic \"Abuse\"."
+  },
+  "sla": {
+   "slug": "sla",
+   "title": "Service Level Agreement",
+   "status": "draft",
+   "version": "0.1-draft",
+   "effective_date": null,
+   "updated_at": "2026-12-19",
+   "body_md": "> **Draft for legal review.** This text is a working draft prepared for Nelsis Limited's legal advisers. It is not yet in force and will be replaced by the approved version.\n\n## Scope\n\nThis SLA will define availability commitments, how availability is measured, and the service credits available when commitments are missed.\n\n## Availability commitment\n\n[Uptime percentage per service to be set by Nelsis Limited. The website does not show an uptime figure until this SLA is approved.]\n\n## Exclusions\n\nScheduled maintenance announced in advance, issues caused by customer configuration, and events outside our reasonable control.\n\n## Service credits\n\n[Credit table to be completed.]\n\n## How to claim\n\nOpen a support ticket within [period] of the incident with the affected service and time window."
+  }
+ },
+ "faqs": {
+  "home": [
+   {
+    "id": "h1",
+    "question": "Can I pay in Bangladeshi taka?",
+    "answer_md": "Yes. Prices are shown in BDT and invoices can be paid with supported Bangladeshi payment methods or bank transfer. USD pricing is available for international customers."
+   },
+   {
+    "id": "h2",
+    "question": "How quickly is my service activated?",
+    "answer_md": "Hosting and VPS orders are provisioned automatically as soon as your payment is verified by the payment provider. Dedicated, GPU and custom servers show an estimated delivery time at checkout, and custom builds are quoted before you pay."
+   },
+   {
+    "id": "h3",
+    "question": "Do you offer free website migration?",
+    "answer_md": "Business and Cloud Hosting plans include migration of existing sites by our team. For other plans, our knowledge base has step-by-step guides and support can help."
+   },
+   {
+    "id": "h4",
+    "question": "Is SSL included?",
+    "answer_md": "Every hosting plan includes free, automatically renewed SSL certificates for all your domains. Organisation-validated and wildcard certificates are available separately."
+   },
+   {
+    "id": "h5",
+    "question": "Can I upgrade later?",
+    "answer_md": "Yes. Hosting and VPS plans can be upgraded from the dashboard. You pay the prorated difference for the rest of your billing period."
+   },
+   {
+    "id": "h6",
+    "question": "What is your refund policy?",
+    "answer_md": "Refund terms are set out in our [Refund Policy](/legal/refund-policy). Domain registrations and some third-party licences are non-refundable once processed by the registry or vendor."
+   }
+  ],
+  "general": [
+   {
+    "id": "g1",
+    "question": "How do I contact support?",
+    "answer_md": "Open a ticket from your customer portal or use the [contact page](/contact). Include the service name so we can find it quickly."
+   },
+   {
+    "id": "g2",
+    "question": "Which payment methods do you accept?",
+    "answer_md": "Supported Bangladeshi payment gateways, mobile financial services, bank transfer and, where available, international cards. The methods available to you are shown at checkout."
+   }
+  ],
+  "shared-hosting": [
+   {
+    "id": "sh1",
+    "question": "How many websites can I host?",
+    "answer_md": "Each plan lists the number of websites it includes. You can add more by upgrading to a larger plan at any time."
+   },
+   {
+    "id": "sh2",
+    "question": "Is a domain included?",
+    "answer_md": "Some yearly plans include a free domain for the first year; this is shown on the plan. You can also use a domain registered elsewhere."
+   },
+   {
+    "id": "sh3",
+    "question": "Can I install WordPress?",
+    "answer_md": "Yes, from the one-click installer in the control panel."
+   }
+  ],
+  "wordpress-hosting": [
+   {
+    "id": "wp1",
+    "question": "Will you update my plugins automatically?",
+    "answer_md": "No. WordPress core security updates are automatic; plugin and theme updates stay under your control because they can change how your site behaves. A snapshot is taken before updates you run from our dashboard."
+   },
+   {
+    "id": "wp2",
+    "question": "What are PHP workers?",
+    "answer_md": "PHP workers handle uncached requests at the same time, such as checkouts and admin pages. Stores and membership sites need more of them than brochure sites."
+   },
+   {
+    "id": "wp3",
+    "question": "Can I move an existing WordPress site?",
+    "answer_md": "Yes. Use our migration plugin guide in the knowledge base, or ask support for help on Business plans."
+   }
+  ],
+  "cloud-hosting": [
+   {
+    "id": "ch1",
+    "question": "How is cloud hosting different from shared hosting?",
+    "answer_md": "Each cloud hosting account has a guaranteed allocation of CPU and memory, isolated from other accounts. On shared hosting, resources are pooled."
+   },
+   {
+    "id": "ch2",
+    "question": "Do I need to manage a server?",
+    "answer_md": "No. You get a control panel just like shared hosting; we look after the operating system and server software."
+   }
+  ],
+  "reseller-hosting": [
+   {
+    "id": "rh1",
+    "question": "Will my clients see the NELSIS brand?",
+    "answer_md": "No. The control panel and nameservers can carry your own brand on supported plans."
+   },
+   {
+    "id": "rh2",
+    "question": "Who supports my clients?",
+    "answer_md": "You provide first-line support to your clients and can escalate technical issues to our engineers."
+   }
+  ],
+  "business-hosting": [
+   {
+    "id": "bh1",
+    "question": "What does priority support mean?",
+    "answer_md": "Tickets from Business plans are placed ahead of the standard queue."
+   },
+   {
+    "id": "bh2",
+    "question": "Is migration really free?",
+    "answer_md": "Yes, for sites moving from another host onto a Business Hosting plan. We will agree a migration window with you."
+   }
+  ],
+  "vps-hosting": [
+   {
+    "id": "vps1",
+    "question": "Which operating systems can I install?",
+    "answer_md": "The available Linux distributions and application images are listed at checkout and in the reinstall menu. They can differ by location."
+   },
+   {
+    "id": "vps2",
+    "question": "Is the VPS managed?",
+    "answer_md": "VPS plans are unmanaged: you have full root access and responsibility for the software. Add management, or choose Managed Cloud, if you want our engineers to run it."
+   },
+   {
+    "id": "vps3",
+    "question": "Can I upgrade without reinstalling?",
+    "answer_md": "CPU and RAM upgrades apply after a reboot. Disk upgrades depend on the location and are shown in the upgrade dialog."
+   }
+  ],
+  "vds-hosting": [
+   {
+    "id": "vds1",
+    "question": "What exactly is dedicated about a VDS?",
+    "answer_md": "The CPU cores assigned to your VDS are reserved for you and are not shared with other customers' virtual machines. RAM is guaranteed, not overcommitted."
+   },
+   {
+    "id": "vds2",
+    "question": "When should I choose a VDS over a VPS?",
+    "answer_md": "When consistent performance matters more than the lowest price: production databases, real-time services and business systems used by many people at once."
+   }
+  ],
+  "dedicated-servers": [
+   {
+    "id": "ds1",
+    "question": "How long does setup take?",
+    "answer_md": "In-stock servers show a delivery estimate at checkout. Custom configurations are quoted with a delivery date."
+   },
+   {
+    "id": "ds2",
+    "question": "Can you manage the server for me?",
+    "answer_md": "Yes. Managed options cover OS updates, monitoring and security patching; they are added at checkout or by contacting sales."
+   }
+  ],
+  "gpu-servers": [
+   {
+    "id": "gpu1",
+    "question": "Which GPUs do you offer?",
+    "answer_md": "The GPU model and memory are listed with each configuration, along with live availability. For other models, request a custom build."
+   },
+   {
+    "id": "gpu2",
+    "question": "Can I mine cryptocurrency?",
+    "answer_md": "No. Cryptocurrency mining is not permitted under our [Acceptable Use Policy](/legal/acceptable-use-policy)."
+   }
+  ],
+  "custom-servers": [
+   {
+    "id": "cs1",
+    "question": "Do I pay before the quote?",
+    "answer_md": "No. We send a written quote first. You pay only after accepting it, and provisioning starts once the payment is verified."
+   },
+   {
+    "id": "cs2",
+    "question": "What if my workload changes?",
+    "answer_md": "Tell us in the quote request. Engineers can suggest configurations that leave room to grow."
+   }
+  ],
+  "business-email": [
+   {
+    "id": "em1",
+    "question": "Can I keep my domain at another registrar?",
+    "answer_md": "Yes. You will need to add the MX, SPF and DKIM records we provide at your DNS provider. Our guide walks through it."
+   },
+   {
+    "id": "em2",
+    "question": "Can I migrate my existing mail?",
+    "answer_md": "Yes, over IMAP. Our team can help with larger migrations."
+   }
+  ],
+  "ssl-certificates": [
+   {
+    "id": "ssl1",
+    "question": "Do I need a paid certificate?",
+    "answer_md": "For most sites, no: the free certificates included with hosting are fully trusted by browsers. Paid OV and EV certificates add verified organisation details."
+   },
+   {
+    "id": "ssl2",
+    "question": "How long does validation take?",
+    "answer_md": "Domain validation takes minutes. Organisation validation usually takes a few business days, depending on how quickly documents are verified."
+   }
+  ],
+  "cdn": [
+   {
+    "id": "cdn1",
+    "question": "Do I have to host with you to use the CDN?",
+    "answer_md": "No. The CDN works with any origin server you point it to."
+   },
+   {
+    "id": "cdn2",
+    "question": "Will the CDN cache my admin pages?",
+    "answer_md": "Default rules skip logged-in and admin paths. You can adjust rules for your application."
+   }
+  ],
+  "backup": [
+   {
+    "id": "bk1",
+    "question": "Where are backups stored?",
+    "answer_md": "Away from the server they protect, encrypted in transit and at rest."
+   },
+   {
+    "id": "bk2",
+    "question": "How do I restore?",
+    "answer_md": "Choose a restore point in the portal and restore a file, a database or the whole system."
+   }
+  ],
+  "managed-cloud": [
+   {
+    "id": "mc1",
+    "question": "What is included in management?",
+    "answer_md": "The scope is agreed in writing during onboarding: typically monitoring, patching, backups and incident response for the agreed systems."
+   },
+   {
+    "id": "mc2",
+    "question": "Do I keep access to my servers?",
+    "answer_md": "Yes. You keep full visibility and access unless you choose otherwise."
+   }
+  ],
+  "domains": [
+   {
+    "id": "d1",
+    "question": "How long does registration take?",
+    "answer_md": "Most domains are registered within minutes of payment verification. Some country extensions take longer."
+   },
+   {
+    "id": "d2",
+    "question": "Is WHOIS privacy included?",
+    "answer_md": "Where the registry allows it, privacy protection is available and shown next to the extension."
+   },
+   {
+    "id": "d3",
+    "question": "Can I register .com.bd or .bd domains?",
+    "answer_md": "Yes. These are handled through the national registry and processed manually by our team; you will be guided through the documents required."
+   }
+  ],
+  "domain-transfer": [
+   {
+    "id": "dt1",
+    "question": "Will my website go down during a transfer?",
+    "answer_md": "No, as long as nameservers stay the same. A transfer changes the registrar, not where the domain points."
+   },
+   {
+    "id": "dt2",
+    "question": "Does a transfer extend my registration?",
+    "answer_md": "For most extensions, a transfer adds one year to the existing expiry date."
+   },
+   {
+    "id": "dt3",
+    "question": "Why is my domain not eligible?",
+    "answer_md": "Common reasons are a lock at the current registrar, registration or transfer in the last 60 days, or an expired domain. The checker tells you which applies."
+   }
+  ],
+  "enterprise": [
+   {
+    "id": "en1",
+    "question": "Do you sign custom agreements?",
+    "answer_md": "Yes. Enterprise engagements use a master services agreement and a written SLA."
+   },
+   {
+    "id": "en2",
+    "question": "Can you work with our procurement process?",
+    "answer_md": "Yes. We provide quotes, invoices and documentation in the format your procurement team needs."
+   }
+  ],
+  "pricing": [
+   {
+    "id": "p1",
+    "question": "Do prices include VAT?",
+    "answer_md": "Prices show whether VAT is included at checkout according to your billing country and the applicable rules."
+   },
+   {
+    "id": "p2",
+    "question": "Why is the first term cheaper?",
+    "answer_md": "Where a promotional price applies, the regular renewal price is shown next to it so you know what renewals cost."
+   }
+  ]
+ }
+}

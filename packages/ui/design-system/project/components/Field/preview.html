@@ -1,0 +1,14 @@
+<!-- @dsCard group="Forms" height=230 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Field — preview</title></head>
+<body>
+<div id="root" class="nc-preview-col"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { display: 'grid', gap: 16, maxWidth: 420, width: '100%' } },
+  h(U.Field, { label: 'Hostname', hint: 'Lowercase letters, numbers and hyphens.', required: true }, h(U.Input, { placeholder: 'srv-production-01', mono: true })),
+  h(U.Field, { label: 'Email', error: 'Enter an email address like name@company.com.' }, h(U.Input, { type: 'email', defaultValue: 'nur@nelsis' }))));
+</script>
+</body>
+</html>

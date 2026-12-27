@@ -1,0 +1,100 @@
+/* NELSIS type styles — generated from tokens/source.mjs. Tailwind v4 utilities: use with variants (md:type-display-xl). */
+@utility type-display-2xl {
+  font-family: var(--font-display-stack);
+  font-size: 72px;
+  line-height: 76px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+@utility type-display-xl {
+  font-family: var(--font-display-stack);
+  font-size: 56px;
+  line-height: 60px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+@utility type-display-lg {
+  font-family: var(--font-display-stack);
+  font-size: 44px;
+  line-height: 48px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+@utility type-heading-xl {
+  font-family: var(--font-display-stack);
+  font-size: 32px;
+  line-height: 38px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+@utility type-heading-lg {
+  font-family: var(--font-display-stack);
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+@utility type-heading-md {
+  font-family: var(--font-sans-stack);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+@utility type-heading-sm {
+  font-family: var(--font-sans-stack);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+@utility type-body-lg {
+  font-family: var(--font-sans-stack);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+@utility type-body-md {
+  font-family: var(--font-sans-stack);
+  font-size: 15px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+@utility type-body-sm {
+  font-family: var(--font-sans-stack);
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+@utility type-label {
+  font-family: var(--font-sans-stack);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+@utility type-overline {
+  font-family: var(--font-sans-stack);
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+@utility type-mono-md {
+  font-family: var(--font-mono-stack);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+@utility type-mono-sm {
+  font-family: var(--font-mono-stack);
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 400;
+  letter-spacing: 0;
+}

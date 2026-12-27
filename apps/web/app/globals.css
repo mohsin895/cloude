@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "@nelsis/ui/styles.css";
+@import "@fontsource-variable/sora";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+@import "@fontsource/hind-siliguri/400.css";
+@import "@fontsource/hind-siliguri/600.css";
+
+/* ---------- Site additions (Phase 02) ---------- */
+@keyframes nc-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@media (prefers-reduced-motion: no-preference) {
+  .nc-float { animation: nc-float 7s ease-in-out infinite; }
+}
+.text-balance { text-wrap: balance; }
+
+/* Long-form CMS content (legal, blog, knowledge base) */
+.nc-prose { color: var(--ink); font-size: 16px; line-height: 28px; }
+.nc-prose > * + * { margin-top: 1em; }
+.nc-prose h2 { font-family: var(--font-display-stack); font-size: 24px; line-height: 32px; font-weight: 600; letter-spacing: -0.01em; margin-top: 2em; }
+.nc-prose h3 { font-size: 18px; line-height: 26px; font-weight: 600; margin-top: 1.6em; }
+.nc-prose a { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+.nc-prose ul { list-style: disc; padding-left: 1.4em; }
+.nc-prose ol { list-style: decimal; padding-left: 1.4em; }
+.nc-prose li + li { margin-top: 0.35em; }
+.nc-prose code { font-family: var(--font-mono-stack); font-size: 0.88em; background: var(--surface-sunken); border: 1px solid var(--line); border-radius: 4px; padding: 0.1em 0.35em; }
+.nc-prose pre { overflow-x: auto; background: var(--surface-sunken); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+.nc-prose pre code { background: none; border: 0; padding: 0; }
+.nc-prose blockquote { border-radius: 10px; background: var(--warning-soft); color: var(--ink); padding: 14px 18px; }
+.nc-prose table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.nc-prose th, .nc-prose td { border-bottom: 1px solid var(--line); padding: 10px 14px; text-align: left; }
+.nc-prose th { background: var(--surface-sunken); font-weight: 600; }
+.nc-prose strong { font-weight: 600; }
+@keyframes nc-packet { 0% { top: 0; opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { top: 100%; opacity: 0; } }
+@media (prefers-reduced-motion: no-preference) { .nc-packet { animation: nc-packet 3.2s var(--ease-standard) infinite; } }
+@media (prefers-reduced-motion: reduce) { .nc-packet { display: none; } }

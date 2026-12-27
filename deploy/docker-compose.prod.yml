@@ -1,0 +1,91 @@
+# NELSIS CLOUD single-host production stack. Real secrets come from deploy/env/*.env (created from the .example files, never committed).
+# Check:   docker compose -f deploy/docker-compose.prod.yml --env-file deploy/env/stack.env config
+# Deploy:  deploy/scripts/deploy.sh <image-tag>
+name: nelsis
+x-api: &api
+  image: ${REGISTRY:-ghcr.io/nelsis}/api:${TAG:?set TAG}
+  env_file: [env/api.env]
+  restart: unless-stopped
+  depends_on: { postgres: { condition: service_healthy }, redis: { condition: service_healthy } }
+  networks: [backend, egress]   # egress: outbound calls to payment gateways, registrars, panels, mail
+  logging: &log { driver: json-file, options: { max-size: "20m", max-file: "5" } }
+
+services:
+  nginx:
+    image: ${REGISTRY:-ghcr.io/nelsis}/nginx:${TAG:?set TAG}
+    environment:
+      NELSIS_WEB_HOST: "${WEB_HOST:?}"
+      NELSIS_API_HOST: "${API_HOST:?}"
+      NELSIS_ORIGIN_AUTH_SECRET: "${ORIGIN_AUTH_SECRET:?set the same value as in env/api.env}"
+      # Cloudflare Origin CA certificate (recommended, see docs/cloudflare) or Let's Encrypt paths.
+      NELSIS_WEB_CERT: "${WEB_CERT:-/etc/ssl/nelsis/origin.pem}"
+      NELSIS_WEB_KEY: "${WEB_KEY:-/etc/ssl/nelsis/origin.key}"
+      NELSIS_API_CERT: "${API_CERT:-/etc/ssl/nelsis/origin.pem}"
+      NELSIS_API_KEY: "${API_KEY:-/etc/ssl/nelsis/origin.key}"
+    ports: ["80:80", "443:443"]
+    volumes:
+      - letsencrypt:/etc/letsencrypt:ro
+      - ./certs:/etc/ssl/nelsis:ro   # origin.pem + origin.key from Cloudflare (Origin CA)
+      - certbot-webroot:/var/www/certbot
+    depends_on: [web, api]
+    restart: unless-stopped
+    networks: [backend, edge]
+    logging: *log
+    healthcheck: { test: ["CMD", "wget", "-qO-", "http://127.0.0.1/nginx-health"], interval: 15s, retries: 5 }
+
+  web:
+    image: ${REGISTRY:-ghcr.io/nelsis}/web:${TAG:?}
+    env_file: [env/web.env]
+    restart: unless-stopped
+    networks: [backend]
+    logging: *log
+    deploy: { resources: { limits: { memory: 1g } } }
+
+  api:
+    <<: *api
+    deploy: { resources: { limits: { memory: 1g } } }
+    volumes: [storage:/var/www/api/storage]
+
+  horizon:
+    <<: *api
+    command: ["php", "artisan", "horizon"]
+    stop_grace_period: 60s
+    healthcheck: { test: ["CMD-SHELL", "php artisan horizon:status | grep -q running"], interval: 30s, retries: 3 }
+    volumes: [storage:/var/www/api/storage]
+
+  scheduler:
+    <<: *api
+    command: ["php", "artisan", "schedule:work"]
+    volumes: [storage:/var/www/api/storage]
+
+  postgres:
+    image: postgres:16-alpine
+    env_file: [env/postgres.env]
+    restart: unless-stopped
+    command: ["postgres", "-c", "wal_level=replica", "-c", "archive_mode=on", "-c", "archive_command=test ! -f /wal-archive/%f && cp %p /wal-archive/%f", "-c", "archive_timeout=60", "-c", "log_min_duration_statement=500", "-c", "shared_preload_libraries=pg_stat_statements"]
+    volumes: [pgdata:/var/lib/postgresql/data, wal-archive:/wal-archive]
+    networks: [backend]
+    logging: *log
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"], interval: 10s, retries: 10 }
+
+  redis:
+    image: redis:7-alpine
+    command: ["sh", "-c", "exec redis-server --appendonly yes --maxmemory-policy noeviction --requirepass \"$$REDIS_PASSWORD\""]
+    env_file: [env/redis.env]
+    volumes: [redisdata:/data]
+    restart: unless-stopped
+    networks: [backend]
+    healthcheck: { test: ["CMD-SHELL", "redis-cli -a \"$$REDIS_PASSWORD\" ping | grep -q PONG"], interval: 10s, retries: 10 }
+
+  certbot:
+    image: certbot/certbot:latest
+    volumes: [letsencrypt:/etc/letsencrypt, certbot-webroot:/var/www/certbot]
+    entrypoint: ["sh", "-c", "trap exit TERM; while :; do certbot renew --webroot -w /var/www/certbot --quiet; sleep 12h & wait $${!}; done"]
+    networks: [edge]
+    restart: unless-stopped
+
+networks:
+  backend: { internal: true }
+  edge: {}
+  egress: {}
+volumes: { pgdata: {}, redisdata: {}, storage: {}, letsencrypt: {}, certbot-webroot: {}, wal-archive: {} }

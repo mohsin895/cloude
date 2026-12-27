@@ -1,0 +1,10 @@
+# Routes alerts to e-mail. Replace the placeholders; add a pager/chat receiver for critical alerts.
+route: { receiver: ops, group_by: [alertname], group_wait: 30s, repeat_interval: 4h }
+receivers:
+  - name: ops
+    email_configs:
+      - to: ops@example.com
+        from: alerts@example.com
+        smarthost: smtp.example.com:587
+        auth_username: __SMTP_USER__
+        auth_password_file: /run/secrets/alertmanager_smtp

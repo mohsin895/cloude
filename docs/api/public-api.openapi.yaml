@@ -1,0 +1,137 @@
+openapi: 3.1.0
+info:
+  title: NELSIS CLOUD Public API
+  version: 1.0.0
+  description: |
+    Read-mostly endpoints consumed server-side by the Next.js public website (Phase 02).
+    Implemented by Laravel under /api/v1/public. All responses use the envelope { data, meta }.
+    Money is integer minor units with an ISO 4217 currency code; plans return prices in every
+    enabled currency so the website can stay statically rendered.
+    Cache: the website revalidates every 5 minutes (catalog, CMS) or 60 minutes (site, locations,
+    legal pages) and on demand: after any admin change Laravel POSTs to the website's
+    /api/revalidate with header x-revalidate-secret and body {"tags": ["catalog:vps"]}.
+servers:
+  - url: https://api.nelsis.cloud/api/v1/public
+  - url: http://localhost:8787/api/v1/public
+    description: Development demo API (apps/mock-api). meta.demo is always true.
+paths:
+  /site:
+    get: { summary: Site configuration, tags: [site], responses: { "200": { description: OK, content: { application/json: { schema: { $ref: "#/components/schemas/SiteEnvelope" } } } } } }
+  /categories:
+    get: { summary: Product categories with starting prices, tags: [catalog], responses: { "200": { description: OK, content: { application/json: { schema: { type: object, properties: { data: { type: array, items: { $ref: "#/components/schemas/Category" } }, meta: { $ref: "#/components/schemas/Meta" } } } } } } } }
+  /categories/{slug}/plans:
+    get:
+      summary: Plans in a category
+      tags: [catalog]
+      parameters: [{ name: slug, in: path, required: true, schema: { type: string, examples: [vps, vds, dedicated, gpu, shared-hosting] } }]
+      responses:
+        "200": { description: OK, content: { application/json: { schema: { type: object, properties: { data: { type: object, properties: { category: { $ref: "#/components/schemas/Category" }, plans: { type: array, items: { $ref: "#/components/schemas/Plan" } } } }, meta: { $ref: "#/components/schemas/Meta" } } } } } }
+        "404": { description: Unknown category }
+  /tlds:
+    get: { summary: Domain extension prices, tags: [domains], responses: { "200": { description: OK, content: { application/json: { schema: { type: object, properties: { data: { type: array, items: { $ref: "#/components/schemas/Tld" } } } } } } } } }
+  /domains/check:
+    post:
+      summary: Domain availability (rate-limited per IP; the website proxies with X-Forwarded-For)
+      tags: [domains]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, required: [query], properties: { query: { type: string, maxLength: 253 } } } } } }
+      responses:
+        "200": { description: OK, content: { application/json: { schema: { type: object, properties: { data: { type: object, properties: { results: { type: array, items: { $ref: "#/components/schemas/DomainCheckResult" } } } } } } } } }
+        "429": { description: Rate limited }
+  /domains/transfer-check:
+    post:
+      summary: Transfer eligibility (does not start a transfer)
+      tags: [domains]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, required: [domain], properties: { domain: { type: string } } } } } }
+      responses: { "200": { description: OK, content: { application/json: { schema: { type: object, properties: { data: { $ref: "#/components/schemas/TransferCheckResult" } } } } } } }
+  /locations:
+    get: { summary: Data center locations, tags: [infrastructure], responses: { "200": { description: OK, content: { application/json: { schema: { type: object, properties: { data: { type: array, items: { $ref: "#/components/schemas/Location" } } } } } } } } }
+  /testimonials:
+    get: { summary: Published testimonials (real, consented customers only; may be empty), tags: [cms], responses: { "200": { description: OK, content: { application/json: { schema: { type: object, properties: { data: { type: array, items: { $ref: "#/components/schemas/Testimonial" } } } } } } } } }
+  /faqs:
+    get:
+      summary: FAQs by scope (home, pricing, domains, domain-transfer, enterprise, or a product page slug)
+      tags: [cms]
+      parameters: [{ name: scope, in: query, required: true, schema: { type: string } }]
+      responses: { "200": { description: OK, content: { application/json: { schema: { type: object, properties: { data: { type: array, items: { $ref: "#/components/schemas/Faq" } } } } } } } }
+  /posts:
+    get:
+      summary: Blog posts (paginated, 9 per page)
+      tags: [cms]
+      parameters: [{ name: page, in: query, schema: { type: integer, minimum: 1 } }, { name: category, in: query, schema: { type: string } }]
+      responses: { "200": { description: OK, content: { application/json: { schema: { type: object, properties: { data: { type: object, properties: { items: { type: array, items: { $ref: "#/components/schemas/PostSummary" } }, page: { type: integer }, pages: { type: integer }, total: { type: integer } } } } } } } } }
+  /posts/{slug}:
+    get: { summary: Blog post, tags: [cms], parameters: [{ name: slug, in: path, required: true, schema: { type: string } }], responses: { "200": { description: OK, content: { application/json: { schema: { type: object, properties: { data: { $ref: "#/components/schemas/Post" } } } } } }, "404": { description: Not found } } }
+  /kb/categories:
+    get: { summary: Knowledge base categories with article summaries, tags: [cms], responses: { "200": { description: OK } } }
+  /kb/articles/{slug}:
+    get: { summary: Knowledge base article, tags: [cms], parameters: [{ name: slug, in: path, required: true, schema: { type: string } }], responses: { "200": { description: OK }, "404": { description: Not found } } }
+  /pages/{slug}:
+    get:
+      summary: CMS page (legal pages terms-of-service, privacy-policy, refund-policy, acceptable-use-policy, sla)
+      tags: [cms]
+      parameters: [{ name: slug, in: path, required: true, schema: { type: string } }]
+      responses: { "200": { description: OK, content: { application/json: { schema: { type: object, properties: { data: { $ref: "#/components/schemas/CmsPage" } } } } } }, "404": { description: Not found } }
+  /contact:
+    post:
+      summary: Contact / sales / quote request. Creates a ticket or lead. Requires X-Site-Key from the website server.
+      tags: [leads]
+      requestBody: { required: true, content: { application/json: { schema: { $ref: "#/components/schemas/ContactRequest" } } } }
+      responses:
+        "202": { description: Accepted, content: { application/json: { schema: { type: object, properties: { data: { type: object, properties: { reference: { type: string } } } } } } } }
+        "422": { description: Validation error }
+        "429": { description: Rate limited }
+components:
+  schemas:
+    Meta: { type: object, properties: { demo: { type: boolean, description: "true only on the development demo API" }, generated_at: { type: string, format: date-time } } }
+    Currency: { type: string, enum: [BDT, USD] }
+    Cycle: { type: string, enum: [hourly, monthly, quarterly, semiannual, annual, biennial, triennial] }
+    Money: { type: object, required: [amount_minor, currency, cycle], properties: { amount_minor: { type: integer }, currency: { $ref: "#/components/schemas/Currency" }, cycle: { $ref: "#/components/schemas/Cycle" } } }
+    SiteEnvelope: { type: object, properties: { data: { $ref: "#/components/schemas/SiteConfig" }, meta: { $ref: "#/components/schemas/Meta" } } }
+    SiteConfig:
+      type: object
+      properties:
+        name: { type: string }
+        legal_name: { type: string }
+        tagline: { type: string }
+        support: { type: object, properties: { email: { type: string }, phone: { type: [string, "null"] }, hours: { type: string } } }
+        address: { type: [object, "null"], properties: { line1: { type: string }, city: { type: string }, country: { type: string } } }
+        sla: { type: object, properties: { uptime_target_percent: { type: [number, "null"], description: "Null until the SLA is approved; the site shows no uptime figure while null" }, credit_policy: { type: [string, "null"] } } }
+        currencies: { type: array, items: { $ref: "#/components/schemas/Currency" } }
+        default_currency: { $ref: "#/components/schemas/Currency" }
+        features: { type: object, additionalProperties: { type: string, enum: [live, beta, planned] } }
+        social: { type: array, items: { type: object, properties: { label: { type: string }, url: { type: string } } } }
+    Category:
+      type: object
+      properties:
+        slug: { type: string }
+        name: { type: string }
+        kind: { type: string, enum: [hosting, server, domain, email, addon, service] }
+        summary: { type: string }
+        plan_count: { type: integer }
+        starting_prices: { type: array, items: { $ref: "#/components/schemas/Money" } }
+    PlanPrice: { type: object, properties: { cycle: { $ref: "#/components/schemas/Cycle" }, currency: { $ref: "#/components/schemas/Currency" }, amount_minor: { type: integer }, setup_fee_minor: { type: integer }, regular_amount_minor: { type: [integer, "null"] } } }
+    Plan:
+      type: object
+      properties:
+        id: { type: string }
+        slug: { type: string }
+        name: { type: string }
+        tagline: { type: [string, "null"] }
+        category_slug: { type: string }
+        featured: { type: boolean }
+        specs: { type: array, items: { type: object, properties: { key: { type: string }, label: { type: string }, value: { type: string }, unit: { type: [string, "null"] } } } }
+        features: { type: array, items: { type: string } }
+        prices: { type: array, items: { $ref: "#/components/schemas/PlanPrice" }, description: "Empty for quote-only plans" }
+        locations: { type: array, items: { type: string } }
+        availability: { type: string, enum: [available, limited, sold_out, quote] }
+        order_url: { type: string, format: uri }
+    Tld: { type: object, properties: { tld: { type: string }, prices: { type: array, items: { type: object, properties: { currency: { $ref: "#/components/schemas/Currency" }, register_minor: { type: [integer, "null"] }, renew_minor: { type: [integer, "null"] }, transfer_minor: { type: [integer, "null"] } } } }, privacy_available: { type: boolean }, promo: { type: boolean }, manual: { type: boolean } } }
+    DomainCheckResult: { type: object, properties: { domain: { type: string }, status: { type: string, enum: [available, taken, unknown, invalid] }, premium: { type: boolean }, prices: { type: array, items: { type: object, properties: { currency: { $ref: "#/components/schemas/Currency" }, register_minor: { type: integer } } } } } }
+    TransferCheckResult: { type: object, properties: { domain: { type: string }, eligible: { type: boolean }, reasons: { type: array, items: { type: string } }, prices: { type: array, items: { type: object, properties: { currency: { $ref: "#/components/schemas/Currency" }, transfer_minor: { type: integer } } } } } }
+    Location: { type: object, properties: { code: { type: string }, city: { type: string }, country: { type: string }, country_code: { type: string }, region: { type: string }, lat: { type: number }, lon: { type: number }, products: { type: array, items: { type: string } }, status: { type: string, enum: [live, coming_soon] } } }
+    Testimonial: { type: object, properties: { id: { type: string }, quote: { type: string }, author_name: { type: string }, author_title: { type: [string, "null"] }, company: { type: [string, "null"] }, source_url: { type: [string, "null"] } } }
+    Faq: { type: object, properties: { id: { type: string }, question: { type: string }, answer_md: { type: string } } }
+    PostSummary: { type: object, properties: { slug: { type: string }, title: { type: string }, excerpt: { type: string }, category: { type: string }, author: { type: string }, published_at: { type: string, format: date }, reading_minutes: { type: integer } } }
+    Post: { allOf: [{ $ref: "#/components/schemas/PostSummary" }, { type: object, properties: { body_md: { type: string }, updated_at: { type: string, format: date } } }] }
+    CmsPage: { type: object, properties: { slug: { type: string }, title: { type: string }, body_md: { type: string }, status: { type: string, enum: [draft, published] }, version: { type: string }, effective_date: { type: [string, "null"], format: date }, updated_at: { type: string, format: date } } }
+    ContactRequest: { type: object, required: [name, email, topic, message], properties: { name: { type: string, maxLength: 120 }, email: { type: string, format: email }, company: { type: string, maxLength: 160 }, topic: { type: string, enum: [sales, enterprise, support, billing, partnership, abuse] }, message: { type: string, maxLength: 5000 } } }

@@ -1,0 +1,73 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-19T08:31:11Z"
+  },
+  "title": "NELSIS CLOUD",
+  "namespace": "NelsisUI",
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
+  "sections": {},
+  "groups": [
+    "Icons"
+  ],
+  "assetGroups": {
+    "Icons": {
+      "name": "Icons",
+      "tile": "s",
+      "order": [
+        "nelsis-gpu.svg",
+        "nelsis-vds.svg",
+        "nelsis-dedicated.svg",
+        "nelsis-cloud-node.svg"
+      ],
+      "files": {
+        "nelsis-gpu.svg": {
+          "name": "nelsis-gpu.svg",
+          "blob": "3a9b4b23e83b19adab9582eb3b6f8d1c",
+          "size": 381,
+          "type": "image/svg+xml"
+        },
+        "nelsis-vds.svg": {
+          "name": "nelsis-vds.svg",
+          "blob": "7714efc2e0f6819db31700a6399bc2de",
+          "size": 385,
+          "type": "image/svg+xml"
+        },
+        "nelsis-dedicated.svg": {
+          "name": "nelsis-dedicated.svg",
+          "blob": "99140bcdcec279c5af1b883ab37411b3",
+          "size": 315,
+          "type": "image/svg+xml"
+        },
+        "nelsis-cloud-node.svg": {
+          "name": "nelsis-cloud-node.svg",
+          "blob": "4cdec287188c8e222c1049ac689dcbc6",
+          "size": 334,
+          "type": "image/svg+xml"
+        }
+      }
+    }
+  },
+  "blobs": {},
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "lastChange": {
+    "by": "Nur Uddin Ahammed",
+    "at": "2026-12-19T08:31:11Z",
+    "via": "Claude",
+    "note": "Phase 01: tokens, 33 components, motion, icons, brand book from @nelsis/ui"
+  }
+}

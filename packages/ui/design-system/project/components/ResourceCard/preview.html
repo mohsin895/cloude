@@ -1,0 +1,17 @@
+<!-- @dsCard group="Data" height=280 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ResourceCard — preview</title></head>
+<body>
+<div id="root" class="nc-preview-col"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 16, width: '100%' } },
+  h(U.ResourceCard, { icon: h(U.Icon, { name: 'vps' }), name: 'srv-sg-01', kind: 'VPS Pro · Singapore', status: 'active',
+    meta: [{ label: 'IPv4', value: '203.0.113.42', mono: true }, { label: 'OS', value: 'Ubuntu 24.04' }, { label: 'Renews', value: '28 Dec 2026' }, { label: 'Plan', value: '4 vCPU · 8 GB' }],
+    actions: h(React.Fragment, null, h(U.Button, { size: 'sm', variant: 'secondary' }, 'Console'), h(U.Button, { size: 'sm', variant: 'ghost' }, 'Reboot')) }),
+  h(U.ResourceCard, { icon: h(U.Icon, { name: 'gpu' }), name: 'gpu-train-02', kind: 'GPU server · custom build', status: 'provisioning',
+    meta: [{ label: 'IPv4', value: 'Assigning…' }, { label: 'Order', value: 'ORD-2026-0091', mono: true }], footer: h(U.Progress, { label: 'Provisioning', value: 42, showValue: true }) })));
+</script>
+</body>
+</html>

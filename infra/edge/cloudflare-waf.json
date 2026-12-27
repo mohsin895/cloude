@@ -1,0 +1,102 @@
+{
+  "_note": "Declarative description of the edge rules NELSIS CLOUD expects. It is a specification, NOT proof of protection: nothing here has been applied to a live Cloudflare account or tested against live traffic. Apply it through the Cloudflare dashboard or Terraform, then verify with infra/edge/verify-edge.sh.",
+  "zone_settings": {
+    "ssl": "strict",
+    "min_tls_version": "1.2",
+    "always_use_https": "on",
+    "automatic_https_rewrites": "on",
+    "security_level": "medium",
+    "browser_check": "on",
+    "http3": "on",
+    "brotli": "on"
+  },
+  "managed_rulesets": [
+    "Cloudflare Managed Ruleset",
+    "Cloudflare OWASP Core Ruleset (paranoia level 2, score threshold 40, start in log mode, then block)",
+    "Cloudflare Free Managed Ruleset"
+  ],
+  "ddos": {
+    "http_ddos_l7": "on (default managed ruleset; leave sensitivity at default and tune from the security events log)",
+    "network_l3_l4": "provided by the network edge on Cloudflare plans; no customer rule required"
+  },
+  "custom_rules": [
+    {
+      "name": "Let signed provider callbacks through",
+      "expression": "(http.request.uri.path contains \"/webhooks/\") or starts_with(http.request.uri.path, \"/api/v1/payments/notifications/\") or starts_with(http.request.uri.path, \"/api/v1/integrations/inbound/\")",
+      "action": "skip remaining custom rules, bot and security-level checks"
+    },
+    {
+      "name": "Block direct-to-origin probes of sensitive paths",
+      "expression": "(http.request.uri.path contains \"/.env\") or (http.request.uri.path contains \"/.git\") or (http.request.uri.path contains \"/vendor/\") or (http.request.uri.path contains \"/storage/\")",
+      "action": "block"
+    },
+    {
+      "name": "Challenge the staff console from outside allowed networks",
+      "expression": "(starts_with(http.request.uri.path, \"/admin\") and not ip.src in $nelsis_staff_networks)",
+      "action": "managed_challenge"
+    },
+    {
+      "name": "Block unusual methods",
+      "expression": "not http.request.method in {\"GET\" \"HEAD\" \"POST\" \"PUT\" \"PATCH\" \"DELETE\" \"OPTIONS\"}",
+      "action": "block"
+    },
+    {
+      "name": "Challenge likely bots on checkout and sign-up",
+      "expression": "(http.request.uri.path in {\"/register\" \"/login\" \"/checkout\"}) and cf.bot_management.score lt 30",
+      "action": "managed_challenge",
+      "needs": "Bot Management plan; otherwise use Super Bot Fight Mode"
+    }
+  ],
+  "rate_limits": [
+    {
+      "name": "Sign-in and password reset",
+      "expression": "starts_with(http.request.uri.path, \"/api/auth/\") or starts_with(http.request.uri.path, \"/api/v1/auth/\") or starts_with(http.request.uri.path, \"/api/v1/staff/auth/\")",
+      "requests_per_period": 20,
+      "period_seconds": 60,
+      "characteristics": [
+        "ip.src"
+      ],
+      "mitigation_timeout_seconds": 600,
+      "action": "block"
+    },
+    {
+      "name": "Public API",
+      "expression": "starts_with(http.request.uri.path, \"/api/v1/public/\")",
+      "requests_per_period": 300,
+      "period_seconds": 60,
+      "characteristics": [
+        "ip.src"
+      ],
+      "mitigation_timeout_seconds": 60,
+      "action": "managed_challenge"
+    },
+    {
+      "name": "Payment callbacks are NOT rate limited by IP (provider addresses are shared) but are signature-checked by the application",
+      "expression": "http.request.uri.path contains \"/webhooks/\" or starts_with(http.request.uri.path, \"/api/v1/integrations/inbound/\")",
+      "action": "skip rate limiting; keep managed rules"
+    }
+  ],
+  "cache_rules": [
+    {
+      "name": "Static assets",
+      "expression": "starts_with(http.request.uri.path, \"/_next/static/\")",
+      "edge_ttl": "1 year, respect origin immutable"
+    },
+    {
+      "name": "Public catalogue API",
+      "expression": "starts_with(http.request.uri.path, \"/api/v1/public/\")",
+      "edge_ttl": "respect origin Cache-Control (s-maxage, stale-while-revalidate sent by PublicCache middleware)"
+    },
+    {
+      "name": "Never cache",
+      "expression": "starts_with(http.request.uri.path, \"/account\") or starts_with(http.request.uri.path, \"/admin\") or starts_with(http.request.uri.path, \"/api/auth\") or starts_with(http.request.uri.path, \"/api/v1/staff\")",
+      "edge_ttl": "bypass"
+    }
+  ],
+  "origin": {
+    "lock": "Edge adds header X-Origin-Auth = ORIGIN_AUTH_SECRET (Transform Rule, request header). The API refuses requests without it. Also allow only the edge ranges at the firewall.",
+    "client_ip_header": "CF-Connecting-IP (set EDGE_CLIENT_IP_HEADER=CF-Connecting-IP)",
+    "nginx": "deploy/docker/nginx/nginx.conf refuses requests without X-Origin-Auth and trusts CF-Connecting-IP only from Cloudflare ranges (deploy/docker/nginx/snippets/cloudflare-ips.conf)"
+  },
+  "_see": "docs/cloudflare/CLOUDFLARE-SETUP.md (step-by-step) and infra/cloudflare/terraform/ (same rules as code)"
+}

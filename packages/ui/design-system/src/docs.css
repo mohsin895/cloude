@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400..700&family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&family=Hind+Siliguri:wght@400;600&display=swap");
+@import "tailwindcss";
+@import "../../src/styles/theme.css";
+@import "../../src/styles/typography.css";
+@import "../../src/styles/base.css";
+@source "../../src";
+@source "../project/components";
+
+/* The documentation site compiles tokens.json into its own tokens.css (same names).
+   Bridge the few names that differ there, and add motion tokens it does not carry. */
+:root {
+  --font-display-stack: var(--font-display);
+  --font-sans-stack: var(--font-sans);
+  --font-mono-stack: var(--font-mono);
+  --duration-instant: 80ms; --duration-fast: 140ms; --duration-base: 220ms; --duration-slow: 360ms; --duration-cinematic: 900ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1); --ease-enter: cubic-bezier(0, 0, 0, 1); --ease-exit: cubic-bezier(0.3, 0, 1, 1); --ease-emphasized: cubic-bezier(0.2, 0, 0, 1.15);
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --duration-instant: 1ms; --duration-fast: 1ms; --duration-base: 1ms; --duration-slow: 1ms; --duration-cinematic: 1ms; }
+}
+body { margin: 0; background: var(--canvas); color: var(--ink); font-family: var(--font-sans-stack); }
+.nc-preview { padding: 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.nc-preview-col { padding: 16px; display: flex; flex-direction: column; gap: 16px; }

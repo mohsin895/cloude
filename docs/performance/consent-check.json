@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-12-24T05:05:37.923Z",
+  "base": "http://localhost:3100",
+  "note": "Requests to ad hosts were aborted; nothing was sent to Google or Meta. IDs are test values.",
+  "results": {
+    "first_visit_no_choice": {
+      "adHostRequests": [],
+      "bannerShown": true,
+      "cookie": null,
+      "rejectAndAcceptSameSize": true,
+      "buttons": [
+        {
+          "id": "consent-reject",
+          "w": 128,
+          "h": 41
+        },
+        {
+          "id": "consent-accept",
+          "w": 128,
+          "h": 41
+        }
+      ]
+    },
+    "reject_all": {
+      "adHostRequests": [],
+      "cookie": "v1.a0.m0",
+      "bannerAfterReload": 0
+    },
+    "accept_all": {
+      "adHostRequests": [
+        "www.googletagmanager.com/gtm.js",
+        "connect.facebook.net/en_US/fbevents.js"
+      ],
+      "cookie": "v1.a1.m1",
+      "consentModeCalls": [
+        "consent,default",
+        "consent,update"
+      ],
+      "scriptsInjected": [
+        "nc-gtm",
+        "nc-fbq"
+      ]
+    },
+    "analytics_only": {
+      "adHostRequests": [
+        "www.googletagmanager.com/gtm.js"
+      ],
+      "cookie": "v1.a1.m0",
+      "scriptsInjected": [
+        "nc-gtm"
+      ],
+      "metaPixelObject": "undefined"
+    },
+    "withdraw_after_accept": {
+      "adHostRequests": [
+        "www.googletagmanager.com/gtm.js",
+        "connect.facebook.net/en_US/fbevents.js"
+      ],
+      "cookie": "v1.a0.m0",
+      "scriptsAfterWithdrawal": 0,
+      "fbq": "undefined"
+    },
+    "tampered_cookie": {
+      "adHostRequests": [],
+      "bannerShown": true
+    }
+  }
+}

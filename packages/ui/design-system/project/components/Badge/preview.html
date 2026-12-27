@@ -1,0 +1,14 @@
+<!-- @dsCard group="Display" height=64 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Badge — preview</title></head>
+<body>
+<div id="root" class="nc-preview"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+  h(U.Badge, null, '8 services'), h(U.Badge, { tone: 'primary' }, 'Popular'), h(U.Badge, { tone: 'success', dot: true }, 'Online'),
+  h(U.Badge, { tone: 'warning' }, 'Due soon'), h(U.Badge, { tone: 'danger' }, '1 overdue'), h(U.Badge, { tone: 'info' }, 'Beta'), h(U.Badge, { tone: 'outline' }, '.com.bd')));
+</script>
+</body>
+</html>

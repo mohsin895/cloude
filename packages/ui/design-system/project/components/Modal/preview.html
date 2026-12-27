@@ -1,0 +1,21 @@
+<!-- @dsCard group="Overlays" height=120 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Modal — preview</title></head>
+<body>
+<div id="root" class="nc-preview"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+function Demo() { var a = useState(false), b = useState(false);
+  return h(React.Fragment, null,
+    h(U.Button, { variant: 'secondary', onClick: function () { a[1](true); } }, 'Change billing cycle'),
+    h(U.Button, { variant: 'danger', onClick: function () { b[1](true); } }, 'Terminate server…'),
+    h(U.Modal, { open: a[0], onOpenChange: a[1], title: 'Change billing cycle', description: 'Your next invoice will reflect the new cycle.',
+      footer: h(React.Fragment, null, h(U.Button, { variant: 'ghost', onClick: function () { a[1](false); } }, 'Cancel'), h(U.Button, { onClick: function () { a[1](false); } }, 'Save changes')) },
+      h(U.Field, { label: 'Cycle' }, h(U.Select, { defaultValue: 'y' }, h('option', { value: 'm' }, 'Monthly'), h('option', { value: 'y' }, 'Yearly')))),
+    h(U.Modal, { open: b[0], onOpenChange: b[1], size: 'sm', dismissible: false, title: 'Terminate srv-sg-01?', description: 'All data on this server is deleted permanently. This cannot be undone.',
+      footer: h(React.Fragment, null, h(U.Button, { variant: 'ghost', onClick: function () { b[1](false); } }, 'Keep server'), h(U.Button, { variant: 'danger', onClick: function () { b[1](false); } }, 'Terminate')) })); }
+ReactDOM.createRoot(document.getElementById('root')).render(h(Demo));
+</script>
+</body>
+</html>

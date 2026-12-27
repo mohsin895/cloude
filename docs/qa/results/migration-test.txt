@@ -1,0 +1,4 @@
+Database migration test, 2026-12-24T06:35:54Z, PostgreSQL 16, empty database nelsis_migrate
+fresh migrate: 52 migrations, 231 tables, 2 s
+demo seed: 2447 rows
+rollback --step=10 then migrate: 42 -> 52 migrations, no pending, no errors

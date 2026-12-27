@@ -1,0 +1,64 @@
+name: api
+
+on:
+  push:
+    paths: ["apps/**", "packages/**", "e2e/**", ".github/workflows/api.yml"]
+  pull_request:
+    paths: ["apps/**", "packages/**", "e2e/**", ".github/workflows/api.yml"]
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: apps/api
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env: { POSTGRES_USER: nelsis, POSTGRES_PASSWORD: nelsis, POSTGRES_DB: nelsis_test }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U nelsis" --health-interval 5s --health-retries 10
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          extensions: pdo_pgsql, redis, intl, bcmath
+          coverage: none
+      - run: composer install --no-interaction --prefer-dist --no-progress
+      - run: cp .env.example .env && php artisan key:generate
+      - run: vendor/bin/pint --test
+      - run: vendor/bin/phpstan analyse --memory-limit=1G --no-progress
+      - run: vendor/bin/pest
+
+  e2e:
+    # Every authentication flow through the real stack: Chrome → Next.js (BFF) → Laravel → PostgreSQL/Redis.
+    runs-on: ubuntu-24.04
+    needs: test
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env: { POSTGRES_USER: nelsis, POSTGRES_PASSWORD: nelsis, POSTGRES_DB: nelsis }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U nelsis" --health-interval 5s --health-retries 10
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with: { php-version: "8.3", extensions: "pdo_pgsql, redis, intl", coverage: none }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", cache: npm }
+      - run: sudo apt-get install -y postgresql-client redis-tools
+      - run: composer install --no-interaction --prefer-dist --no-progress
+        working-directory: apps/api
+      - run: cp .env.example .env && php artisan key:generate
+        working-directory: apps/api
+      - run: npm ci && npm run tokens
+      - run: npx playwright install --with-deps chrome
+      - run: npm run e2e
+        env: { DB_HOST: 127.0.0.1, DB_PASSWORD: nelsis }

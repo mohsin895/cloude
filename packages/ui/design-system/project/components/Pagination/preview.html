@@ -1,0 +1,13 @@
+<!-- @dsCard group="Navigation" height=64 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Pagination — preview</title></head>
+<body>
+<div id="root" class="nc-preview"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+function Demo() { var p = useState(3); return h(U.Pagination, { page: p[0], pageCount: 12, onPageChange: p[1] }); }
+ReactDOM.createRoot(document.getElementById('root')).render(h(Demo));
+</script>
+</body>
+</html>

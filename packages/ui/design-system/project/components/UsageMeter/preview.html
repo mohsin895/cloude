@@ -1,0 +1,15 @@
+<!-- @dsCard group="Data" height=170 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>UsageMeter — preview</title></head>
+<body>
+<div id="root" class="nc-preview-col"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { display: 'grid', gap: 16, maxWidth: 440, width: '100%' } },
+  h(U.UsageMeter, { label: 'Disk', used: 41.2, total: 50, unit: 'GB' }),
+  h(U.UsageMeter, { label: 'Bandwidth', used: 480, total: 1000, unit: 'GB' }),
+  h(U.UsageMeter, { label: 'Inodes', used: 296000, total: 300000, unit: 'files' })));
+</script>
+</body>
+</html>

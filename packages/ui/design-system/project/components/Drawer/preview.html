@@ -1,0 +1,16 @@
+<!-- @dsCard group="Overlays" height=100 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Drawer — preview</title></head>
+<body>
+<div id="root" class="nc-preview"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+function Demo() { var a = useState(false);
+  return h(React.Fragment, null, h(U.Button, { variant: 'secondary', onClick: function () { a[1](true); } }, 'Open order summary'),
+    h(U.Drawer, { open: a[0], onOpenChange: a[1], title: 'Order summary', description: 'VPS Pro · Singapore', footer: h(U.Button, { onClick: function () { a[1](false); } }, 'Checkout') },
+      h('p', { className: 'type-body-md text-ink-muted' }, 'Line items, coupon and totals go here.'))); }
+ReactDOM.createRoot(document.getElementById('root')).render(h(Demo));
+</script>
+</body>
+</html>

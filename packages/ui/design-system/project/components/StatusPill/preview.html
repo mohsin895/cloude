@@ -1,0 +1,12 @@
+<!-- @dsCard group="Display" height=96 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>StatusPill — preview</title></head>
+<body>
+<div id="root" class="nc-preview"></div>
+<script>
+var U = window.NelsisUI, h = React.createElement, useState = React.useState;
+ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, ['active','pending','provisioning','suspended','terminated','failed','paid','unpaid','overdue','refunded','expiring','expired'].map(function (s) { return h(U.StatusPill, { key: s, status: s }); })));
+</script>
+</body>
+</html>
